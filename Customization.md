@@ -6,45 +6,66 @@ You can customize everything as you want. However, common settings are already s
 
 Changes user name of prompt and page title
 
+### search
+
+Changes the default search engine
+
+```js
+search: {
+   default: "https://google.com/search?q=", // Search URL
+   target: "_self"                          // URL Target (_self opens within the page)
+}
+```
+
 ### prompt
 
 The mighty prompt line for your input
 
-- **usercolor:** User name color
-- **atcolor:** @ symbol color
-- **hostcolor:** Browser name display color
-- **promptcolor:** The prompt symbol color
-- **prompt:** Prompt symbol (defaults to ❯)
+```js
+prompt: {
+   usercolor: "green",      // User name color
+   atcolor: "gray",         // @ symbol color
+   hostcolor: "magenta",    // Browser name display color
+   promptcolor: "magenta",  // The prompt symbol color
+   prompt: "❯",             // Prompt symbol (defaults to ❯)
+   ctrlc: true              // Enable `CTRL+C` key to clear the prompt     
+},
+```
 
 ### colors
 
 Colors used throughout the app
 
-- **backgorundcolor:** Page background color
-- **windowcolor:** Terminal window background color
-- **glowcolor:** You can glow the terminal borders (keep "" for disabling)
-- **white:** Prompt white text color
-- **gray:** Prompt gray text color
-- **black:** Prompt black text color
-- **red:** Prompt red text color
-- **green:** Prompt green text color
-- **yellow:** Prompt yellow text color
-- **blue:** Prompt blue text color
-- **cyan:** Prompt cyan text color
-- **magenta:** Prompt magenta text color
-- **purple:** Prompt purple text color
+```js
+colors: {
+   backgroundcolor: "#121317", // Page background color
+   windowcolor: "#1e212b",     // Terminal window background color
+   glowcolor: "none",          // You can glow the terminal borders (keep "" for disabling)
+   white: "#e2e2e2",           // Prompt white text color
+   gray: "#97989d",            // Prompt gray text color
+   black: "#16161e",           // Prompt black text color
+   red: "#ec6183",             // Prompt red text color
+   green: "#2ed8a2",           // Prompt green text color
+   yellow: "#e8b195",          // Prompt yellow text color
+   blue: "#2bc3de",            // Prompt blue text color
+   cyan: "#62e0e2",            // Prompt cyan text color
+   magenta: "#e069aa",         // Prompt magenta text color
+   purple: "#d1aff8"           // Prompt purple text color
+}
+```
 
-### Commands
+### Custom Commands
 
-Custom commands for search queries. Requires array of objects
+Custom commands executes links with your prompt
 
 ```js
 // Example custom command for searching google from prompt
 // Usage: 
 // g: mighty google search keywords
 {
-	name: "g",
-	url: "https://google.com/search?q={}"
+   alias: "g",                            // Command prefix
+   name: "Google Search",                 // Shows on help command
+   url: "https://google.com/search?q={}"  // URL - command replaces {} with query
 }
 ```
 
@@ -52,17 +73,17 @@ Custom commands for search queries. Requires array of objects
 
 Defines each link group
 
-```json
+```js
 {
-	title: "General", // Section title
-	color: "green",   // Section title color
-	links: [          // Requires array of objects
-		{
-			name: "Portfolio",            // Link name
-			url: "https://cancellek.com", // Link URL
-			icon: "mdi:web",              // Link icon (use https://iconify.design for icons)
-			target: "_blank"              // Launch target can be individually set
-		}
-	]
+   title: "General", // Section title
+   color: "green",   // Section title color
+   links: [          // Requires array of objects
+	{
+	   name: "Portfolio",            // Link name
+	   url: "https://cancellek.com", // Link URL
+	   icon: "mdi:web",              // Link icon (use https://iconify.design for icons)
+	   target: "_blank"              // Launch target can be individually set
+	}
+   ]
 }
 ```
