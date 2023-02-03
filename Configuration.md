@@ -22,15 +22,16 @@ The mighty prompt line for your input
 
 ```js
 prompt: {
-   usercolor: "green",      // User name color
-   atcolor: "gray",         // @ symbol color
-   hostcolor: "magenta",    // Browser name display color
-   promptcolor: "magenta",  // The prompt symbol color
-   prompt: "❯",             // Prompt symbol (defaults to ❯)
-   caretcolor: "green",     // Caret color (the | symbol on input)
-   selectionbg: "#e8b195",  // Selection background color
-   selectionfg: "#16161e",  // Selection text color
-   ctrlc: true              // Enable `CTRL+C` key to clear the prompt     
+   ctrlc: true                // Enable `CTRL+C` key to clear the prompt    
+   placeholder: "command...", // Placeholder text for command line (can be empty)
+   usercolor: "green",        // User name color
+   atcolor: "gray",           // @ symbol color
+   hostcolor: "magenta",      // Browser name display color
+   promptcolor: "magenta",    // The prompt symbol color
+   prompt: "❯",               // Prompt symbol (defaults to ❯)
+   caretcolor: "green",       // Caret color (the | symbol on input)
+   selectionbg: "#e8b195",    // Selection background color
+   selectionfg: "#16161e",    // Selection text color 
 },
 ```
 
