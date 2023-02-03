@@ -6,17 +6,6 @@ You can customize everything as you want. However, common settings are already s
 
 Changes user name of prompt and page title
 
-### search
-
-Changes the default search engine
-
-```js
-search: {
-   default: "https://google.com/search?q=", // Search URL
-   target: "_self"                          // URL Target (_self opens within the page)
-}
-```
-
 ### prompt
 
 The mighty prompt line for your input
@@ -54,6 +43,17 @@ colors: {
    cyan: "#62e0e2",            // Prompt cyan text color
    magenta: "#e069aa",         // Prompt magenta text color
    purple: "#d1aff8"           // Prompt purple text color
+}
+```
+
+### search
+
+Changes the default search engine
+
+```js
+search: {
+   default: "https://google.com/search?q=", // Search URL
+   target: "_self"                          // URL Target (_self opens within the page)
 }
 ```
 
