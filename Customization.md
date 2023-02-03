@@ -28,6 +28,9 @@ prompt: {
    hostcolor: "magenta",    // Browser name display color
    promptcolor: "magenta",  // The prompt symbol color
    prompt: "❯",             // Prompt symbol (defaults to ❯)
+   caretcolor: "green",     // Caret color (the | symbol on input)
+   selectionbg: "#e8b195",  // Selection background color
+   selectionfg: "#16161e",  // Selection text color
    ctrlc: true              // Enable `CTRL+C` key to clear the prompt     
 },
 ```
