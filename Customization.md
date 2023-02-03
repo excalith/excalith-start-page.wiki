@@ -38,7 +38,7 @@ Colors used throughout the app
 
 Custom commands for search queries. Requires array of objects
 
-```json
+```js
 // Example custom command for searching google from prompt
 // Usage: 
 // g: mighty google search keywords
