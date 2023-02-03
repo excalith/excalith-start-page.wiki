@@ -2,12 +2,10 @@ You can customize everything as you want. However, common settings are already s
 
 ## Configuration Keys
 
-### username
-
+### Username
 Changes user name of prompt and page title
 
-### terminal
-
+### Terminal
 The window and background related settings
 
 ```js
@@ -19,8 +17,7 @@ terminal: {
 }
 ```
 
-### prompt
-
+### Prompt
 The mighty prompt line for your input
 
 ```js
@@ -37,8 +34,7 @@ prompt: {
 },
 ```
 
-### colors
-
+### Colors
 Colors used throughout the app
 
 ```js
@@ -56,8 +52,18 @@ colors: {
 }
 ```
 
-### search
+### Nfetch
+Displays time, date, system and browser information. Trying to mimic `neofetch` command.
 
+```js
+nfetch: {
+   timeformat: "HH:mm",      // Time format
+   dateformat: "DD/MM/YYYY", // Date format
+   titlecolor: "yellow"      // Title color data
+}
+```
+
+### Search
 Changes the default search engine
 
 ```js
@@ -68,7 +74,6 @@ search: {
 ```
 
 ### Custom Commands
-
 Custom commands executes links with your prompt
 
 ```js
@@ -83,7 +88,6 @@ Custom commands executes links with your prompt
 ```
 
 ### Sections
-
 Defines each link group
 
 ```js
