@@ -53,7 +53,7 @@ colors: {
 ```
 
 ### Nfetch
-Displays time, date, system and browser information. Trying to mimic `neofetch` command.
+Displays time, date, system and browser information. Trying to mimic [neofetch](https://github.com/dylanaraps/neofetch) command.
 
 ```js
 nfetch: {
