@@ -73,6 +73,15 @@ search: {
 }
 ```
 
+### URL
+Configuration for URL launcing (ie. `github.com`)
+
+```js
+url: {
+   target: "_self" // Launches URL with target _self (within same tab)
+},
+```
+
 ### Custom Commands
 Custom commands executes links with your prompt
 
