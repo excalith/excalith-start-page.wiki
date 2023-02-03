@@ -6,6 +6,19 @@ You can customize everything as you want. However, common settings are already s
 
 Changes user name of prompt and page title
 
+### terminal
+
+The window and background related settings
+
+```js
+terminal: {
+   fixedheight: true,          // Locks window height to list view (other views such as help won't change the height)
+   backgroundcolor: "#121317", // Page background color
+   windowcolor: "#1e212b",     // Terminal window background color
+   glowcolor: "none",          // You can glow the terminal borders (keep "" for disabling)
+}
+```
+
 ### prompt
 
 The mighty prompt line for your input
@@ -30,9 +43,6 @@ Colors used throughout the app
 
 ```js
 colors: {
-   backgroundcolor: "#121317", // Page background color
-   windowcolor: "#1e212b",     // Terminal window background color
-   glowcolor: "none",          // You can glow the terminal borders (keep "" for disabling)
    white: "#e2e2e2",           // Prompt white text color
    gray: "#97989d",            // Prompt gray text color
    black: "#16161e",           // Prompt black text color
