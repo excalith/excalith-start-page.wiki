@@ -41,8 +41,8 @@ The most common problems I can think of are
 You can create your own Start Page on top of my project easily! In order to do this, you should follow some steps:
 
 ### Cloning
-1. Fork this repository first. This way, you can make your own configurations and change anything you want without hassling with my version.
-2. Clone your own fork!
+1. Either `Clone` of `Fork` the project. This way, you can make your own configurations and change anything you want without hassling with my version.
+2. You may want to remove the `.github/workflows` folder since it builds Docker image to my Docker repository. (Won't work without my auth information anyway)
 3. Install [Yarn Package Manager](https://yarnpkg.com/) which is required to preview your configuration before publishing.
    - Fire up your beloved terminal
    - Locate your clone directory
