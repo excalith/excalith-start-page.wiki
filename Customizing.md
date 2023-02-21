@@ -1,6 +1,6 @@
 There are multiple ways of customization options available
 
-## 1. Using Online Version
+## Online Version
 You can use the online version as it is. However, if you want to customize the settings as you like, you can import your own configuration file from an URL.
 
 ### Importing Remote Configuration
@@ -37,7 +37,7 @@ The most common problems I can think of are
 - Your URL does not return JSON file (might return with some html mumbo-jumbo)
 
 
-## 2. Cloning The Project
+## Clone
 You can create your own Start Page on top of my project easily! In order to do this, you should follow some steps:
 
 ### Cloning
@@ -58,7 +58,7 @@ If you do this;
 - Do not push your small changes directly into main branch. I suggest you to use develop branch for this. 
 
 
-## 3. Docker Container
+## Docker Container
 You can pull the docker image to run it locally within the docker container.
 
 ```bash
