@@ -1,5 +1,7 @@
-## Using Online Version
-You can use the online version as you want. However, if you want to customize the settings as you like, you can import your own configuration file from an URL.
+There are multiple ways of customization options available
+
+## 1. Using Online Version
+You can use the online version as it is. However, if you want to customize the settings as you like, you can import your own configuration file from an URL.
 
 ### Importing Remote Configuration
 1. Download the [sample config json](https://github.com/excalith/excalith-start-page/blob/main/public/sample_settings.json) file
@@ -35,7 +37,7 @@ The most common problems I can think of are
 - Your URL does not return JSON file (might return with some html mumbo-jumbo)
 
 
-## Creating Your Own Project
+## 2. Cloning The Project
 You can create your own Start Page on top of my project easily! In order to do this, you should follow some steps:
 
 ### Cloning
@@ -56,8 +58,9 @@ If you do this;
 - Do not push your small changes directly into main branch. I suggest you to use develop branch for this. 
 
 
-## Docker
+## 3. Docker Container
 You can pull the docker image to run it locally within the docker container.
+
 ```bash
 # Pull from Docker
 docker pull excalith/start-page
