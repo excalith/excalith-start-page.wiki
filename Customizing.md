@@ -1,7 +1,7 @@
 ## Using Online Version
 You can use the online version as you want. However, if you want to customize the settings as you like, you can import your own configuration file from an URL.
 
-To do that;
+### Importing Remote Configuration
 1. Download the [sample config json](https://github.com/excalith/excalith-start-page/blob/main/public/sample_settings.json) file
 2. Edit values as you want. If you are not sure about what to change, please refer to [configuration](https://github.com/excalith/excalith-start-page/wiki/Configuration) wiki page
 3. Upload somewhere that can be read directly
@@ -19,6 +19,7 @@ config export
 config reset
 ```
 
+### Troubleshooting Remote Configs
 If you think you did something nasty and broke down the app through importing config file, please follow these steps before opening an issue
 1. On your browser, open `Developer Tools`. The shortcuts to open it can vary on browsers, so please check your browser documentation about how to open it.
 2. Locate `Storage` tab in the `Developer Tools` panel.
