@@ -54,3 +54,7 @@ I prefer [Vercel](https://vercel.com/) for such purposes. You can create a Verce
 If you do this;
 - Do not forget to lock your main branch from anyone. Accept pull requests instead
 - Do not push your small changes directly into main branch. I suggest you to use develop branch for this. 
+
+
+### Docker
+I need to add some other features before creating a Docker for this.
