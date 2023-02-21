@@ -10,10 +10,10 @@ The window and background related settings
 
 ```js
 terminal: {
-   fixedheight: true,          // Locks window height to list view (other views such as help won't change the height)
-   backgroundcolor: "#121317", // Page background color
-   windowcolor: "#1e212b",     // Terminal window background color
-   glowcolor: "none",          // You can glow the terminal borders (keep "" for disabling)
+   fixedHeight: true,          // Locks window height to list view (other views such as help won't change the height)
+   backgroundColor: "#121317", // Page background color
+   windowColor: "#1e212b",     // Terminal window background color
+   glowColor: "none",          // You can glow the terminal borders (keep "" for disabling)
 }
 ```
 
@@ -22,16 +22,16 @@ The mighty prompt line for your input
 
 ```js
 prompt: {
-   ctrlc: true                // Enable `CTRL+C` key to clear the prompt    
+   ctrlC: true                // Enable `CTRL+C` key to clear the prompt    
    placeholder: "command...", // Placeholder text for command line (can be empty)
-   usercolor: "green",        // User name color
-   atcolor: "gray",           // @ symbol color
-   hostcolor: "magenta",      // Browser name display color
-   promptcolor: "magenta",    // The prompt symbol color
-   prompt: "❯",               // Prompt symbol (defaults to ❯)
+   userColor: "green",        // User name color
+   atColor: "gray",           // @ symbol color
+   hostColor: "magenta",      // Browser name display color
+   promptColor: "magenta",    // The prompt symbol color
+   promptSymbol: "❯",               // Prompt symbol (defaults to ❯)
    caretcolor: "green",       // Caret color (the | symbol on input)
-   selectionbg: "#e8b195",    // Selection background color
-   selectionfg: "#16161e",    // Selection text color 
+   caretColor: "#e8b195",    // Selection background color
+   selectionFg: "#16161e",    // Selection text color 
 },
 ```
 
@@ -53,24 +53,14 @@ colors: {
 }
 ```
 
-### Nfetch
+### Fetch
 Displays time, date, system and browser information. Trying to mimic [neofetch](https://github.com/dylanaraps/neofetch) command.
 
 ```js
-nfetch: {
-   timeformat: "HH:mm",      // Time format
-   dateformat: "DD/MM/YYYY", // Date format
-   titlecolor: "yellow"      // Title color data
-}
-```
-
-### Search
-Changes the default search engine
-
-```js
-search: {
-   default: "https://google.com/search?q=", // Search URL
-   target: "_self"                          // URL Target (_self opens within the page)
+fetch: {
+   timeFormat: "HH:mm",      // Time format
+   dateFormat: "DD/MM/YYYY", // Date format
+   titleColor: "yellow"      // Title color data
 }
 ```
 
@@ -83,17 +73,20 @@ url: {
 },
 ```
 
-### Custom Commands
-Custom commands executes links with your prompt
+### Search
+Defines the default search engine and sets aliases for additional engines
 
 ```js
-// Example custom command for searching google from prompt
-// Usage: 
-// g: mighty google search keywords
-{
-   alias: "g",                            // Command prefix
-   name: "Google Search",                 // Shows on help command
-   url: "https://google.com/search?q={}"  // URL - command replaces {} with query
+search: {
+   default: "https://google.com/search?q=", // Search URL
+   target: "_self",                         // URL Target (_self opens within the page)
+   shortcutRegex: "([A-Za-z0-9]+) (.*)",    // Regex for splitting prefix and query
+   shortcuts: [
+   {
+      alias: "g",                            // Alias for search engine prefix (ie. g for Google)
+      name: "Google Search",                 // Display name for help command
+      url: "https://google.com/search?q={}"  // URL - command replaces {} with query
+   }
 }
 ```
 
@@ -108,8 +101,7 @@ Defines each link group
 	{
 	   name: "Portfolio",            // Link name
 	   url: "https://cancellek.com", // Link URL
-	   icon: "mdi:web",              // Link icon (use https://iconify.design for icons)
-	   target: "_blank"              // Launch target can be individually set
+	   icon: "mdi:web"              // Link icon (use https://iconify.design for icons)
 	}
    ]
 }
