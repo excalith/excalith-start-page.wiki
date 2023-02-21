@@ -28,9 +28,9 @@ prompt: {
    atColor: "gray",           // @ symbol color
    hostColor: "magenta",      // Browser name display color
    promptColor: "magenta",    // The prompt symbol color
-   promptSymbol: "❯",               // Prompt symbol (defaults to ❯)
+   promptSymbol: "❯",         // Prompt symbol (defaults to ❯)
    caretcolor: "green",       // Caret color (the | symbol on input)
-   caretColor: "#e8b195",    // Selection background color
+   caretColor: "#e8b195",     // Selection background color
    selectionFg: "#16161e",    // Selection text color 
 },
 ```
@@ -40,16 +40,16 @@ Colors used throughout the app
 
 ```js
 colors: {
-   white: "#e2e2e2",           // Prompt white text color
-   gray: "#97989d",            // Prompt gray text color
-   black: "#16161e",           // Prompt black text color
-   red: "#ec6183",             // Prompt red text color
-   green: "#2ed8a2",           // Prompt green text color
-   yellow: "#e8b195",          // Prompt yellow text color
-   blue: "#2bc3de",            // Prompt blue text color
-   cyan: "#62e0e2",            // Prompt cyan text color
-   magenta: "#e069aa",         // Prompt magenta text color
-   purple: "#d1aff8"           // Prompt purple text color
+   white: "#e2e2e2",  // Prompt white text color
+   gray: "#97989d",   // Prompt gray text color
+   black: "#16161e",  // Prompt black text color
+   red: "#ec6183",    // Prompt red text color
+   green: "#2ed8a2",  // Prompt green text color
+   yellow: "#e8b195", // Prompt yellow text color
+   blue: "#2bc3de",   // Prompt blue text color
+   cyan: "#62e0e2",   // Prompt cyan text color
+   magenta: "#e069aa" // Prompt magenta text color
+   purple: "#d1aff8"  // Prompt purple text color
 }
 ```
 
@@ -65,7 +65,7 @@ fetch: {
 ```
 
 ### URL
-Configuration for URL launcing (ie. `github.com`)
+Configuration for URL launching (ie. `github.com`)
 
 ```js
 url: {
@@ -101,7 +101,7 @@ Defines each link group
 	{
 	   name: "Portfolio",            // Link name
 	   url: "https://cancellek.com", // Link URL
-	   icon: "mdi:web"              // Link icon (use https://iconify.design for icons)
+	   icon: "mdi:web"               // Link icon (use https://iconify.design for icons)
 	}
    ]
 }
