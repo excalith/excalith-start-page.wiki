@@ -8,14 +8,14 @@ You can use the online version as you want. However, if you want to customize th
 
 Within the start page, you can use these commands
 
-```
-// Imports the configuration file from URL
+```bash
+# Imports the configuration file from URL
 config import https://raw.githubusercontent.com/excalith/excalith-start-page/main/public/sample_settings.json
 
-// Exports the local configuration file
+# Exports the local configuration file
 config export
 
-// Resets the configuration to default
+# Resets the configuration to default
 config reset
 ```
 
@@ -57,4 +57,11 @@ If you do this;
 
 
 ## Docker
-I need to add some other features before creating a Docker for this.
+You can pull the docker image to run it locally within the docker container.
+```bash
+# Pull from Docker
+docker pull excalith/start-page
+
+# Start container (you can change the port 8080 into something you want)
+docker run --name start-page -p 8080:3000 -d excalith/start-page
+```
