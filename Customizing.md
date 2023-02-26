@@ -61,10 +61,13 @@ If you do this;
 ## Docker Container
 You can pull the docker image to run it locally within the docker container.
 
+**Pull from Docker**
 ```bash
-# Pull from Docker
 docker pull excalith/start-page
+```
 
-# Start container (you can change the port 8080 into something you want)
-docker run --name start-page -p 8080:3000 -d excalith/start-page
+**Start container**
+> You can change the port mapping of 8080 into something you want
+```bash
+docker run --name start-page --restart=always -p 8080:3000 -d excalith/start-page
 ```
