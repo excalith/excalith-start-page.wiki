@@ -61,12 +61,16 @@ If you do this;
 ## Docker Container
 You can pull the docker image to run it locally within the docker container.
 
-**Pull from Docker**
+**Pull Image From Repo**
 ```bash
-docker pull excalith/start-page
+# From Docker
+docker pull excalith/start-page:latest
+
+# From GitHub
+docker pull ghcr.io/excalith/excalith-start-page:latest
 ```
 
-**Start container**
+**Start Container**
 > You can change the port mapping of 8080 into something you want
 ```bash
 docker run --name start-page --restart=always -p 8080:3000 -d excalith/start-page
