@@ -1,7 +1,12 @@
 There are multiple ways of customization options available
 
 ## Online Version
-You can use the online version as it is. However, if you want to customize the settings as you like, you can import your own configuration file from an URL.
+You can use the online version and customize it the way you want. All customiztaions will stored on your browser storage. Nothing will be stored on server.
+
+### Editing Local Configuration
+1. Use `config edit` command to launch editor
+2. When you complete editing, hit `SAVE` button located on the bottom right of the window
+3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
 
 ### Importing Remote Configuration
 1. Download the [sample config json](https://github.com/excalith/excalith-start-page/blob/main/public/sample_settings.json) file
@@ -15,7 +20,7 @@ Within the start page, you can use these commands
 config import https://raw.githubusercontent.com/excalith/excalith-start-page/main/public/sample_settings.json
 
 # Exports the local configuration file
-config export
+config edit
 
 # Resets the configuration to default
 config reset
