@@ -1,4 +1,4 @@
-You can customize everything as you want. However, common settings are already seperated from the code. You can find the configuration file in [src/startpage.config.js](https://github.com/excalith/excalith-start-page/blob/main/src/startpage.config.js).
+You can customize everything as you want. However, common settings are already seperated from the code. You can find the configuration file in [startpage.config.js](https://github.com/excalith/excalith-start-page/blob/main/startpage.config.js).
 
 ## Configuration Keys
 
