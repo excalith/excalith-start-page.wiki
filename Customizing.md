@@ -13,19 +13,6 @@ You can use the online version and customize it the way you want. All customizta
 2. Edit values as you want. If you are not sure about what to change, please refer to [configuration](https://github.com/excalith/excalith-start-page/wiki/Configuration) wiki page
 3. Upload somewhere that can be read directly
 
-Within the start page, you can use these commands
-
-```bash
-# Imports the configuration file from URL
-config import https://raw.githubusercontent.com/excalith/excalith-start-page/main/public/sample_settings.json
-
-# Exports the local configuration file
-config edit
-
-# Resets the configuration to default
-config reset
-```
-
 ### Troubleshooting Remote Configs
 If you think you did something nasty and broke down the app through importing config file, please follow these steps before opening an issue
 1. On your browser, open `Developer Tools`. The shortcuts to open it can vary on browsers, so please check your browser documentation about how to open it.
