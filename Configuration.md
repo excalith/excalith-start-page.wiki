@@ -40,16 +40,16 @@ Colors used throughout the app
 
 ```js
 colors: {
-   white: "#e2e2e2",  // Prompt white text color
-   gray: "#97989d",   // Prompt gray text color
-   black: "#16161e",  // Prompt black text color
-   red: "#ec6183",    // Prompt red text color
-   green: "#2ed8a2",  // Prompt green text color
-   yellow: "#e8b195", // Prompt yellow text color
-   blue: "#2bc3de",   // Prompt blue text color
-   cyan: "#62e0e2",   // Prompt cyan text color
-   magenta: "#e069aa" // Prompt magenta text color
-   purple: "#d1aff8"  // Prompt purple text color
+   white: "#e2e2e2",   // Prompt white text color
+   gray: "#97989d",    // Prompt gray text color
+   black: "#16161e",   // Prompt black text color
+   red: "#ec6183",     // Prompt red text color
+   green: "#2ed8a2",   // Prompt green text color
+   yellow: "#e8b195",  // Prompt yellow text color
+   blue: "#2bc3de",    // Prompt blue text color
+   cyan: "#62e0e2",    // Prompt cyan text color
+   magenta: "#e069aa", // Prompt magenta text color
+   purple: "#d1aff8"   // Prompt purple text color
 }
 ```
 
