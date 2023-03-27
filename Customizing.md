@@ -9,9 +9,7 @@ You can use the online version and customize it the way you want. All customizta
 3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
 
 ### Importing Remote Configuration
-1. Download the [sample config json](https://github.com/excalith/excalith-start-page/blob/main/public/sample_settings.json) file
-2. Edit values as you want. If you are not sure about what to change, please refer to [configuration](https://github.com/excalith/excalith-start-page/wiki/Configuration) wiki page
-3. Upload somewhere that can be read directly
+You can import the json configurations from someone else with `config import <url>`
 
 ### Troubleshooting Remote Configs
 If you think you did something nasty and broke down the app through importing config file, please follow these steps before opening an issue
