@@ -5,15 +5,35 @@ With this guide, you have the ability to configure virtually anything. Whether y
 ### Username
 Changes user name of prompt and page title
 
+### Theme
+Theme colors throughout the app
+
+```js
+theme: {
+   backgroundColor: "#121317",
+   windowColor: "#1e212b",
+   glowColor: "#6b5cb157",
+   white: "#e2e2e2",
+   gray: "#97989d",
+   black: "#16161e",
+   red: "#ec6183",
+   green: "#2ed8a2",
+   yellow: "#e8b195",
+   blue: "#2bc3de",
+   cyan: "#62e0e2",
+   magenta: "#e069aa",
+   purple: "#d1aff8",
+   orange: "#ff8800"
+}
+```
+
 ### Terminal
 The window and background related settings
 
 ```js
 terminal: {
-   fixedHeight: true,          // Locks window height to list view (other views such as help won't change the height)
-   backgroundColor: "#121317", // Page background color
-   windowColor: "#1e212b",     // Terminal window background color
-   glowColor: "none",          // You can glow the terminal borders (keep "" for disabling)
+   fixedHeight: true,  // Locks window height to list view (other views such as help won't change the height)
+   glowEnabled: true   // Enables or disables the glow
 }
 ```
 
@@ -30,27 +50,9 @@ prompt: {
    promptColor: "magenta",    // The prompt symbol color
    promptSymbol: "❯",         // Prompt symbol (defaults to ❯)
    caretcolor: "green",       // Caret color (the | symbol on input)
-   caretColor: "#e8b195",     // Selection background color
-   selectionFg: "#16161e",    // Selection text color 
+   selectionBg: "yellow",     // Text selection background color
+   selectionFg: "black"       // Text selection foreground color
 },
-```
-
-### Colors
-Colors used throughout the app
-
-```js
-colors: {
-   white: "#e2e2e2",   // Prompt white text color
-   gray: "#97989d",    // Prompt gray text color
-   black: "#16161e",   // Prompt black text color
-   red: "#ec6183",     // Prompt red text color
-   green: "#2ed8a2",   // Prompt green text color
-   yellow: "#e8b195",  // Prompt yellow text color
-   blue: "#2bc3de",    // Prompt blue text color
-   cyan: "#62e0e2",    // Prompt cyan text color
-   magenta: "#e069aa", // Prompt magenta text color
-   purple: "#d1aff8"   // Prompt purple text color
-}
 ```
 
 ### Fetch
@@ -68,8 +70,10 @@ fetch: {
 Configuration for URL launching (ie. `github.com`)
 
 ```js
-url: {
-   target: "_self" // Launches URL with target _self (within same tab)
+urlLaunch: {
+   target: "_self",        // Launches URL with target _self (within same tab)
+   defaultColor: "white",  // URL default color
+   hoverColor: "purple"    // URL hover color
 },
 ```
 
