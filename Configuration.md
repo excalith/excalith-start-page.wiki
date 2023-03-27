@@ -5,6 +5,10 @@ With this guide, you have the ability to configure virtually anything. Whether y
 ### Username
 Changes user name of prompt and page title
 
+```js
+username: "Your Name"
+```
+
 ### Theme
 Theme colors throughout the app
 
