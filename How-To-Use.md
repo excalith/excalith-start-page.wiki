@@ -1,4 +1,10 @@
-There are multiple ways of customization options available
+There are multiple ways of using Excalith Start Page
+
+Here is how I use it:
+- **Docker Version** for computers, which runs in a local container
+- **Online Version** for mobile devices (such as iPad) and remote devices (such as remote VMs)
+
+I think it would be better to `clone` the project and store your own configurations. I will be regularly updating this project with my own taste, so you will have your own version with your preferences.
 
 ## Online Version
 You can use the online version and customize it the way you want. All customiztaions will stored on your browser storage. Nothing will be stored on server.
