@@ -3,32 +3,20 @@ There are multiple ways of customization options available
 ## Online Version
 You can use the online version and customize it the way you want. All customiztaions will stored on your browser storage. Nothing will be stored on server.
 
+
 ### Editing Local Configuration
 1. Use `config edit` command to launch editor
 2. When you complete editing, hit `SAVE` button located on the bottom right of the window
 3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
 
+
 ### Importing Remote Configuration
 You can import the json configurations from someone else with `config import <url>`
-
-### Troubleshooting Remote Configs
-If you think you did something nasty and broke down the app through importing config file, please follow these steps before opening an issue
-1. On your browser, open `Developer Tools`. The shortcuts to open it can vary on browsers, so please check your browser documentation about how to open it.
-2. Locate `Storage` tab in the `Developer Tools` panel.
-3. Open `Local Storage` from the storage tree
-4. On the storage list, you should see key-value pairs. Locate `settings` key
-5. Check if the value of settings is set
-   - Check if settings key is present in the list
-   - Check if it is a valid JSON file
-   - You can delete `settings` to reset back to default configuration
-
-The most common problems I can think of are
-- Your JSON file is not valid
-- Your URL does not return JSON file (might return with some html mumbo-jumbo)
 
 
 ## Clone
 You can create your own Start Page on top of my project easily! In order to do this, you should follow some steps:
+
 
 ### Cloning
 1. Either `Clone` of `Fork` the project. This way, you can make your own configurations and change anything you want without hassling with my version.
