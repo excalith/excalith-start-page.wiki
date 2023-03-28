@@ -1,6 +1,6 @@
 ## Overview
 - [[Home]]
-- [[How To Use]]
+- [[Getting Started]]
 
 ## Customization
 - [[Configuration]]
