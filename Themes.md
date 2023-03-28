@@ -15,6 +15,7 @@ If you think you have created a common theme people might like, please send a pu
 - Fill the theme structure with your own colors
 - Send a PR!
 
+For more information, please refer to [contributing guideline](https://github.com/excalith/excalith-start-page/blob/main/.github/CONTRIBUTING.md).
 
 ## Theme Structure
 Here is the theme structure with the default theme
@@ -33,7 +34,7 @@ Here is the theme structure with the default theme
    "blue": "#2bc3de",
    "cyan": "#62e0e2",
    "magenta": "#e069aa",
-   "purple": "#d1aff8",
+   "violet": "#d1aff8",
    "orange": "#ff8800"
 }
 ```
