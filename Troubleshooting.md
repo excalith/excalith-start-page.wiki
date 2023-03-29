@@ -10,6 +10,8 @@ If you think you did something nasty and broke down the app through importing co
    - Check if it is a valid JSON file
    - You can delete `settings` to reset back to default configuration
 
+You can always copy settings contents into your code editor and paste it back after editing your changes.
+
 The most common problems I can think of are
 - Your JSON file is not valid
 - Your URL does not return JSON file (might return with some html mumbo-jumbo)
