@@ -1,6 +1,4 @@
-## How To Update
-
-Before updating, you **really** should check the [releases](https://github.com/excalith/excalith-start-page/releases) for possible breaking changes and learn how to migrate your configuration to new versions.
+Before updating, you **really** should check the [releases](https://github.com/excalith/excalith-start-page/releases) for possible breaking changes and learn how to migrate your configuration to new versions. Otherwise you may mess up with your configuration file.
 
 ### Online
 
