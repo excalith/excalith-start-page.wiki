@@ -1,6 +1,7 @@
 ## Overview
 - [[Home]]
 - [[Getting Started]]
+- [[Updating]]
 
 ## Customization
 - [[Configuration]]
