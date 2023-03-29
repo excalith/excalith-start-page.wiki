@@ -105,6 +105,7 @@ Defines each link group
 {
    title: "General", // Section title
    color: "green",   // Section title color
+   align: "left",    // Text alignment of each section
    links: [          // Requires array of objects
 	{
 	   name: "Portfolio",            // Link name
