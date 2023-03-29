@@ -1,4 +1,7 @@
-Before updating, you **really** should check the [releases](https://github.com/excalith/excalith-start-page/releases) for possible breaking changes and learn how to migrate your configuration to new versions. Otherwise you may mess up with your configuration file.
+Before updating, you **really** should check the changes for possible breaking changes and learn how to migrate your configuration to new versions. Otherwise you may mess up with your configuration file.
+
+- [CHANGELOG.md](https://github.com/excalith/excalith-start-page/blob/main/CHANGELOG.md) contains unreleased features and notes
+- [Releases](https://github.com/excalith/excalith-start-page/releases) contains release notes
 
 ### Online
 
@@ -16,7 +19,7 @@ If you have cloned this project and hosting it either on local or remote;
 
 ### Docker
 
-Check the releases for breaking changes. If there are breaking changes;
+Check the latest changes for breaking changes. If there are breaking changes;
 1. Copy your configuration using `config edit` command and paste it into your beloved code editor
 2. Make the necessary changes within code editor
 3. Pull the latest semver from registries
@@ -26,4 +29,4 @@ Check the releases for breaking changes. If there are breaking changes;
 
 ### Importing Remote Config
 
-The `config import <url>` command imports configurations from remote storages. If this is how you are using this app, you should check the releases for breaking changes and make the necessary fixes to your configurations. After doing that, you can import your local configuration from your remote storage.
+The `config import <url>` command imports configurations from remote storages. If this is how you are using this app, you should check the latest changes for breaking changes and make the necessary fixes to your configurations. After doing that, you can import your local configuration from your remote storage.
