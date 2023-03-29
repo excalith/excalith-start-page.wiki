@@ -6,7 +6,7 @@ Here is how I use it:
 
 
 ## Online Version
-You can use the online version and customize it the way you want. All customiztaions will stored on your browser storage. Nothing will be stored on server.
+Online version is more likely a tech preview that will be regularly updated. This may break your configurations. With that in  mind, you can still use the online version and customize it the way you want. All customiztaions will stored on your browser storage. Nothing will be stored on server.
 
 
 ### Editing Local Configuration
