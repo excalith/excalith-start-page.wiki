@@ -22,3 +22,8 @@ Check the releases for breaking changes. If there are breaking changes;
 3. Pull the latest semver from registries
 4. Launch the start page (will show default configurations)
 5. Paste your modified changes into built-in editor using `config edit`
+
+
+### Importing Remote Config
+
+The `config import <url>` command imports configurations from remote storages. If this is how you are using this app, you should check the releases for breaking changes and make the necessary fixes to your configurations. After doing that, you can import your local configuration from your remote storage.
