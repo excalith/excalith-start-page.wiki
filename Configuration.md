@@ -33,6 +33,18 @@ theme: {
 }
 ```
 
+### Wallpaper
+You can add wallpapers to your start page, fade in using fancy easings and blur the image.
+
+```js
+wallpaper: {
+   url: "https://source.unsplash.com/1920x1080/?neon-city", // URL of the image
+   easing: "ease-in-out", // Easing: ease-in, ease-out, ease-in-out
+   fadeIn: true,          // Fade In image after load   
+   blur: true             // Blur image
+}
+```
+
 ### Terminal
 The window and background related settings
 
@@ -64,11 +76,29 @@ prompt: {
 ### Fetch
 Displays time, date, system and browser information. Trying to mimic [neofetch](https://github.com/dylanaraps/neofetch) command.
 
+For `fetch.data`;
+- You can reorder them by changing the order of the array.
+- You can remove the ones you don't want to display.
+- You can add new ones by adding new items to the array. For example, `Test Title: Test description` will display even without a variable
+- Use `seperator` to add a space between items
+- Use `colors` to display the colors of the theme
+
 ```js
 fetch: {
-   timeFormat: "HH:mm",      // Time format
-   dateFormat: "DD/MM/YYYY", // Date format
-   titleColor: "yellow"      // Title color data
+   timeFormat: "HH:mm",       // Time format
+   dateFormat: "DD/MM/YYYY",  // Date format
+   titleColor: "yellow",      // Title color
+   image: "icon.svg",         // Image URL
+   data: [
+      "Time: {time}",    // Displays time
+      "Date: {date}",    // Displays date
+      "{seperator}",     // Adds blank line
+      "OS: {osName} {osVersion}",  // Displays OS name and OS version
+      "Browser: {browser} {browserVersion}",  // Displays browser name and browser version
+      "Engine: {engineName}",  // Displays browser engine
+      "{seperator}",     // Adds blank line
+      "{colors}"         // Shows theme colors
+   ]
 }
 ```
 
@@ -104,16 +134,20 @@ search: {
 Defines each link group
 
 ```js
-{
-   title: "General", // Section title
-   color: "green",   // Section title color
-   align: "left",    // Text alignment of each section
-   links: [          // Requires array of objects
-	{
-	   name: "Portfolio",            // Link name
-	   url: "https://cancellek.com", // Link URL
-	   icon: "mdi:web"               // Link icon (use https://iconify.design for icons)
-	}
+sections: { 
+   list: [  // Contains sections
+      {
+         title: "Dev",   // Section title
+         color: "green", // Section title color
+         align: "left",  // Text alignment of each section
+         links: [        // Contains section links
+            {
+               name: "GitHub",             // Link name
+               url: "https://github.com",  // Link URL
+               icon: "mdi:github"          // Link icon (use https://iconify.design for icons)
+            }
+         ]
+      }
    ]
 }
 ```
