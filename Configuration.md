@@ -1,6 +1,4 @@
-This guide shows you the configuration file for latest release and provides all the necessary instructions to configure this project.
-
-You can also find the default configuration file in [startpage.config.js](https://github.com/excalith/excalith-start-page/blob/main/startpage.config.js).
+This guide shows you the configuration file for latest release and provides all the necessary instructions to configure this project. You can also find the default configuration file in [startpage.config.js](https://github.com/excalith/excalith-start-page/blob/main/startpage.config.js).
 
 ## Configuration Keys
 
