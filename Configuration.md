@@ -90,14 +90,14 @@ fetch: {
    titleColor: "yellow",      // Title color
    image: "icon.svg",         // Image URL
    data: [
-      "Time: {time}",    // Displays time
-      "Date: {date}",    // Displays date
-      "{seperator}",     // Adds blank line
+      "Time: {time}",              // Displays time
+      "Date: {date}",              // Displays date
+      "{seperator}",               // Adds blank line
       "OS: {osName} {osVersion}",  // Displays OS name and OS version
-      "Browser: {browser} {browserVersion}",  // Displays browser name and browser version
-      "Engine: {engineName}",  // Displays browser engine
-      "{seperator}",     // Adds blank line
-      "{colors}"         // Shows theme colors
+      "Browser: {browser} {browserVersion}", // Displays browser name and browser version
+      "Engine: {engineName}",      // Displays browser engine
+      "{seperator}",               // Adds blank line
+      "{colors}"                   // Shows theme colors
    ]
 }
 ```
