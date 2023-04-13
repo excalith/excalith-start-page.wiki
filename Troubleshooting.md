@@ -4,7 +4,7 @@ If the app is not working on your end:
 - You either did something nasty and broke down the app through config file
 - Or updated the app but forgot to update your configuration to match with new goodies
 
-> **Info**  The most common problem for this issue is your config file is not valid or became obsolete with a new update.
+> The most common problem for this issue is your config file is not valid or became obsolete with a new update.
 
 Please follow these steps before opening an issue
 
