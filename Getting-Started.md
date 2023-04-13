@@ -10,28 +10,41 @@ Online version is more likely a tech preview that will be regularly updated. Usi
 
 With that in  mind, you can still use the online version and customize it the way you want. All customiztaions will be stored on your browser storage.
 
-
-### Importing Remote Configuration
+### Customizing
+#### Importing Remote Configuration
 If you want to use online version, I would recommend you to use the remote configuration import feature. This feature allows you to import your json configuration from an URL using `config import <url>`. This way, you will always have a backup file of your configuration. 
 
-### Editing Local Configuration
+#### Editing Local Configuration
 1. Use `config edit` command to launch editor
 2. When you complete editing, hit `SAVE` button located on the bottom right of the window
 3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
 
 ## Clone
-You can create your own Start Page on top of my project easily! In order to do this, you should follow some steps:
+A good approach to make your own start page is to make a clone / fork of this project. This way, you will have control over your configurations and versions. Please note that new versions might have breaking changes. If you want to update to the latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
 
 ### Cloning
-1. Either `Clone` of `Fork` the project. This way, you can make your own configurations and change anything you want without hassling with my version.
+1. Either `Clone` of `Fork` the project.
 2. You may want to remove the `.github/workflows` folder since it builds Docker image to my Docker repository. (Won't work without my auth information anyway)
-3. Install [Yarn Package Manager](https://yarnpkg.com/) which is required to preview your configuration before publishing.
+3. Install [NodeJS](https://nodejs.org/en/download) and [Yarn Package Manager](https://yarnpkg.com/)
    - Fire up your beloved terminal
-   - Locate your clone directory
+   - Locate to the project directory
    - Use `yarn` command within project directory to install all dependencies
    - Use `yarn dev` command to start local server for preview (follow the link in the terminal to open it in browser)
-4. Update the [config file](https://github.com/excalith/excalith-start-page/blob/main/src/startpage.config.js) as you want. As long as no new dependencies added, browser will reload with your changes immediately.
-5. When you are happy with your configuration, commit and push your changes into your remote! 
+
+### Customizing
+#### Config File
+Since you have direct control of the config file, you can customize it the way you want! 
+1. Update the [config file](https://github.com/excalith/excalith-start-page/blob/main/src/startpage.config.js) as you want.
+2. When you are happy with your configuration, commit and push your changes into your remote! 
+
+#### Importing Remote Configuration
+Just in case you already have a configuration JSON stored somewhere, you can import it using `config import <url>`.
+
+#### Editing Local Configuration
+If you want to try out some changes, you can use the built-in editor without hassling with the default config file of yours.
+1. Use `config edit` command to launch editor
+2. When you complete editing, hit `SAVE` button located on the bottom right of the window
+3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
 
 ### Deploying
 I prefer [Vercel](https://vercel.com/) for such purposes. You can create a Vercel account, and link your own repository there. Whenever you push your changes into `main` branch, it will automatically deploy your version into Vercel servers, with a human-readable link.
@@ -41,7 +54,9 @@ If you do this;
 
 
 ## Docker Container
-Docker is the most convenient way to host the start page. You can either use the image from Docker Hub or Github Registry.
+Docker is the most convenient way to host the start page. Using the image, you can choose which version to use and your configuration will not cause any issues with new versions breaking changes. If you want to update to latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
+
+You can either use the image from Docker Hub or Github Registry.
 
 ### From Docker Hub
 
