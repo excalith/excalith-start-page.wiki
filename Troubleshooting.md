@@ -6,7 +6,12 @@ If the app is not working on your end:
 
 > The most common problem for this issue is your config file is not valid or became obsolete with a new update.
 
-Please follow these steps before opening an issue
+With the `v2.3.0`, we now have error handling for issues.
+<img width="853" alt="Screenshot 2023-04-13 at 18 24 21" src="https://user-images.githubusercontent.com/9248355/231808162-38c12118-c4b5-4094-8a22-f6da0aeb3f12.png">
+
+If you haven't made any changes besides testing things out, you can click `Erase and Delete All Data` to reset back to the default configuration.
+
+Otherwise, please follow these steps before opening an issue
 
 1. On your browser, open `Developer Tools`. The shortcuts to open it can vary on browsers, so please check your browser documentation about how to open it.
 2. Locate `Storage` tab in the `Developer Tools` panel.
