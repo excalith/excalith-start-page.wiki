@@ -44,17 +44,28 @@ If you do this;
 ## Docker Container
 You can pull the docker image to run it locally within the docker container.
 
-**Pull Image From Repo**
-```bash
-# From Docker
-docker pull excalith/start-page:latest
+### From Docker Hub
 
-# From GitHub
+Pull the latest image
+```bash
+docker pull excalith/start-page:latest
+```
+
+Run the image (change the port mapping of 8080 into something you want)
+```bash
+docker run --name start-page --restart=always -p 8080:3000 -d excalith/start-page
+```
+
+---
+
+### From GHCR
+
+Pull the latest image
+```bash
 docker pull ghcr.io/excalith/excalith-start-page:latest
 ```
 
-**Start Container**
-> You can change the port mapping of 8080 into something you want
+Run the image (change the port mapping of 8080 into something you want)
 ```bash
-docker run --name start-page --restart=always -p 8080:3000 -d excalith/start-page
+docker run --name start-page --restart=always -p 8080:3000 -d ghcr.io/excalith/excalith-start-page
 ```
