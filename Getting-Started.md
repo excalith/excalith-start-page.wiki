@@ -41,7 +41,7 @@ If you do this;
 
 
 ## Docker Container
-You can pull the docker image to run it locally within the docker container.
+Docker is the most convenient way to host the start page. You can either use the image from Docker Hub or Github Registry.
 
 ### From Docker Hub
 
@@ -67,10 +67,11 @@ Run the image (change the port mapping of 8080 into something you want)
 docker run --name start-page --restart=always -p 8080:3000 -d ghcr.io/excalith/excalith-start-page
 ```
 
-### Importing Remote Configuration
+### Customizing
+#### Importing Remote Configuration
 If you want to use online version, I would recommend you to use the remote configuration import feature. This feature allows you to import your json configuration from an URL using `config import <url>`. This way, you will always have a backup file of your configuration. 
 
-### Editing Local Configuration
+#### Editing Local Configuration
 1. Use `config edit` command to launch editor
 2. When you complete editing, hit `SAVE` button located on the bottom right of the window
 3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
