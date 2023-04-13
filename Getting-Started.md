@@ -6,22 +6,21 @@ Here is how I use it:
 
 
 ## Online Version
-Online version is more likely a tech preview that will be regularly updated. This may break your configurations. With that in  mind, you can still use the online version and customize it the way you want. All customiztaions will stored on your browser storage. Nothing will be stored on server.
+Online version is more likely a tech preview that will be regularly updated. Using online version as your daily start page may break your configurations one day. I suggest you to use other options instead where you have the control of upates.
 
+With that in  mind, you can still use the online version and customize it the way you want. All customiztaions will be stored on your browser storage.
+
+
+### Importing Remote Configuration
+If you want to use online version, I would recommend you to use the remote configuration import feature. This feature allows you to import your json configuration from an URL using `config import <url>`. This way, you will always have a backup file of your configuration. 
 
 ### Editing Local Configuration
 1. Use `config edit` command to launch editor
 2. When you complete editing, hit `SAVE` button located on the bottom right of the window
 3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
 
-
-### Importing Remote Configuration
-You can import the json configurations from someone else with `config import <url>`
-
-
 ## Clone
 You can create your own Start Page on top of my project easily! In order to do this, you should follow some steps:
-
 
 ### Cloning
 1. Either `Clone` of `Fork` the project. This way, you can make your own configurations and change anything you want without hassling with my version.
@@ -67,3 +66,11 @@ Run the image (change the port mapping of 8080 into something you want)
 ```bash
 docker run --name start-page --restart=always -p 8080:3000 -d ghcr.io/excalith/excalith-start-page
 ```
+
+### Importing Remote Configuration
+If you want to use online version, I would recommend you to use the remote configuration import feature. This feature allows you to import your json configuration from an URL using `config import <url>`. This way, you will always have a backup file of your configuration. 
+
+### Editing Local Configuration
+1. Use `config edit` command to launch editor
+2. When you complete editing, hit `SAVE` button located on the bottom right of the window
+3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
