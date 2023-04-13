@@ -56,8 +56,6 @@ Run the image (change the port mapping of 8080 into something you want)
 docker run --name start-page --restart=always -p 8080:3000 -d excalith/start-page
 ```
 
----
-
 ### From GHCR
 
 Pull the latest image
