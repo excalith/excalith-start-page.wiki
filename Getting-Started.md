@@ -22,16 +22,50 @@ If you want to use online version, I would recommend you to use the remote confi
 3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
 
 ## Clone
-A good approach to make your own start page is to make a clone / fork of this project. This way, you will have control over your configurations and versions. Please note that new versions might have breaking changes. If you want to update to the latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
+A good approach to make your own start page is to make a clone of this project. This way, you will have control over your configurations and versions. Please note that new versions might have breaking changes. If you want to update to the latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
 
 ### Cloning
-1. Either `Clone` of `Fork` the project.
+1. `Clone` the project.
 2. You may want to remove the `.github/workflows` folder since it builds Docker image to my Docker repository. (Won't work without my auth information anyway)
 3. Install [NodeJS](https://nodejs.org/en/download) and [Yarn Package Manager](https://yarnpkg.com/)
    - Fire up your beloved terminal
    - Locate to the project directory
    - Use `yarn` command within project directory to install all dependencies
-   - Use `yarn dev` command to start local server for preview (follow the link in the terminal to open it in browser)
+ 4. Update the `startpage.config.js` file and any other files you want to customize
+   - Use `yarn dev` command to start local server for preview of your changes
+ 5. Commit and push your changes to your remote repository
+
+
+### Running The App
+
+#### Local
+You can use `yarn export` command to export the project into `out` folder. Then you can use [PM2](https://pm2.keymetrics.io/) or any equivalent service to host the project locally, even auto-start after reboots/restarts.
+
+#### Docker Image
+You can create your own Docker image and host it locally.
+
+Create Docker Image
+```bash
+docker build -t start-page-test
+```
+
+Run Docker Image (change the port mapping of 8080 into something you want)
+```bash
+docker run --name start-page-test --restart=always -p 8080:3000 start-page-test
+```
+
+Check URL
+```bash
+http://localhost:8080
+```
+
+#### Deploying
+I prefer [Vercel](https://vercel.com/) for such purposes. You can create a Vercel account, and link your own repository there. Whenever you push your changes into `main` branch, it will automatically deploy your version into Vercel servers, with a human-readable link.
+
+If you prefer this way, please refer to [Vercel Documentation](https://vercel.com/docs) for more information and;
+- Do not forget to lock your main branch from anyone. Accept pull requests instead
+- Do not push your small changes directly into main branch. I suggest you to use develop branch for this. 
+
 
 ### Customizing
 #### Config File
@@ -47,13 +81,6 @@ If you want to try out some changes, you can use the built-in editor without has
 1. Use `config edit` command to launch editor
 2. When you complete editing, hit `SAVE` button located on the bottom right of the window
 3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
-
-### Deploying
-I prefer [Vercel](https://vercel.com/) for such purposes. You can create a Vercel account, and link your own repository there. Whenever you push your changes into `main` branch, it will automatically deploy your version into Vercel servers, with a human-readable link.
-If you do this;
-- Do not forget to lock your main branch from anyone. Accept pull requests instead
-- Do not push your small changes directly into main branch. I suggest you to use develop branch for this. 
-
 
 ## Docker Container
 Docker is the most convenient way to host the start page. Using the image, you can choose which version to use and your configuration will not cause any issues with new versions breaking changes. If you want to update to latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
