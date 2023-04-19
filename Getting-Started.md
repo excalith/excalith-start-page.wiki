@@ -21,11 +21,11 @@ If you want to use online version, I would recommend you to use the remote confi
 2. When you complete editing, hit `SAVE` button located on the bottom right of the window
 3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
 
-## Clone
-A good approach to make your own start page is to make a clone of this project. I suggest you to use this method over others. This way, you will have control over your configurations and versions. Please note that new versions might have breaking changes. If you want to update to the latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
+## Fork
+A good approach to make your own start page is to make a fork of this project. I suggest you to use this method over others. This way, you will have control over your configurations and versions. Please note that new versions might have breaking changes. If you want to update to the latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
 
-### Cloning
-1. `Clone` the project.
+### Fork The Project
+1. `Fork` the project.
 2. You may want to remove the `.github/workflows` folder since it builds Docker image to my Docker repository. (Won't work without my auth information anyway)
 3. Install [NodeJS](https://nodejs.org/en/download) and [Yarn Package Manager](https://yarnpkg.com/)
    - Fire up your beloved terminal
