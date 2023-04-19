@@ -3,7 +3,7 @@ There are multiple ways of using Excalith Start Page
 
 Here is how I prefer to use it:
 - **Docker Version** for computers, which runs in a local container. 
-- **Online Version** for mobile devices (such as iPad) and remote devices (such as remote VMs). Please refer to [Online Version] below (#OnlineVersion) for some warnings.
+- **Online Version** for mobile devices (such as iPad) and remote devices (such as remote VMs). Please refer to [Online Version](#OnlineVersion) below for some warnings.
 
 After chosing a way to use, you should add the URL of this project to your browsers new tab page. This will override the browsers default new tab page with Excalith Start Page.
 
