@@ -22,7 +22,7 @@ If you want to use online version, I would recommend you to use the remote confi
 3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
 
 ## Clone
-A good approach to make your own start page is to make a clone of this project. This way, you will have control over your configurations and versions. Please note that new versions might have breaking changes. If you want to update to the latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
+A good approach to make your own start page is to make a clone of this project. I suggest you to use this method over others. This way, you will have control over your configurations and versions. Please note that new versions might have breaking changes. If you want to update to the latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
 
 ### Cloning
 1. `Clone` the project.
@@ -38,7 +38,7 @@ A good approach to make your own start page is to make a clone of this project. 
 
 ### Running The App
 
-#### Local
+#### Local Server
 You can use `yarn export` command to export the project into `out` folder. Then you can use [PM2](https://pm2.keymetrics.io/) or any equivalent service to host the project locally, even auto-start after reboots/restarts.
 
 #### Docker Image
@@ -46,12 +46,12 @@ You can create your own Docker image and host it locally.
 
 Create Docker Image
 ```bash
-docker build -t start-page-test
+docker build -t start-page .
 ```
 
 Run Docker Image (change the port mapping of 8080 into something you want)
 ```bash
-docker run --name start-page-test --restart=always -p 8080:3000 start-page-test
+docker run --name start-page --restart=always -p 8080:3000 start-page
 ```
 
 Check URL
@@ -59,7 +59,7 @@ Check URL
 http://localhost:8080
 ```
 
-#### Deploying
+#### Deploying To Web
 I prefer [Vercel](https://vercel.com/) for such purposes. You can create a Vercel account, and link your own repository there. Whenever you push your changes into `main` branch, it will automatically deploy your version into Vercel servers, with a human-readable link.
 
 If you prefer this way, please refer to [Vercel Documentation](https://vercel.com/docs) for more information and;
@@ -83,7 +83,7 @@ If you want to try out some changes, you can use the built-in editor without has
 3. If you are seeing `Incorrect JSON` error, please check your JSON code for errors
 
 ## Docker Container
-Docker is the most convenient way to host the start page. Using the image, you can choose which version to use and your configuration will not cause any issues with new versions breaking changes. If you want to update to latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
+Docker is another convenient way to host the start page. Using the image, you can choose which version to use and your configuration will not cause any issues with new versions breaking changes. If you want to update to latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
 
 You can either use the image from Docker Hub or Github Registry.
 
