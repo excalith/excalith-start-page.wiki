@@ -1,9 +1,11 @@
+## How To Use
 There are multiple ways of using Excalith Start Page
 
-Here is how I use it:
-- **Docker Version** for computers, which runs in a local container
-- **Online Version** for mobile devices (such as iPad) and remote devices (such as remote VMs)
+Here is how I prefer to use it:
+- **Docker Version** for computers, which runs in a local container. 
+- **Online Version** for mobile devices (such as iPad) and remote devices (such as remote VMs). Please refer to [Online Version] below (#OnlineVersion) for some warnings.
 
+After chosing a way to use, you should add the URL of this project to your browsers new tab page. This will override the browsers default new tab page with Excalith Start Page.
 
 ## Online Version
 Online version is more likely a tech preview that will be regularly updated. Using online version as your daily start page may break your configurations one day. I suggest you to use other options instead where you have the control of upates.
