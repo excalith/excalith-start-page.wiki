@@ -1,6 +1,6 @@
 Thanks for checking out this wiki!
 
-You can find some tips on [configuration](https://github.com/excalith/excalith-start-page/wiki/Configuration) for the configuration file and [how to use](https://github.com/excalith/excalith-start-page/wiki/How-To-Use) for ideas on using and making this project your own!
+You can find some tips on [configuration](https://github.com/excalith/excalith-start-page/wiki/Configuration) for the configuration file and [getting started](https://github.com/excalith/excalith-start-page/wiki/Getting-Started) for ideas on using and making this project your own!
 
 There are multiple ways of using Excalith Start Page. Here is how I use it:
 - **Docker Version** for computers, which runs in a local container
