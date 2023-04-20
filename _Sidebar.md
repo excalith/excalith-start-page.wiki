@@ -7,5 +7,6 @@
 - [[Configuration]]
 - [[Themes]]
 
-## Issues
+## Help
+- [[FAQ]]
 - [[Troubleshooting]]
