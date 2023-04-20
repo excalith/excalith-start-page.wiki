@@ -8,9 +8,7 @@ Here is an example of how I prefer to use it:
 After chosing a way to use, you should assign your browsers new tab page with this projects URL (either local or remote). This will override the browsers default new tab page with Excalith Start Page.
 
 ## Online Version
-**BEWARE:** Online version is more likely a tech preview that will be regularly updated.
-
-Using online version as your daily start page may break your configurations one day. I suggest you to use other options instead where you have the control of upates.
+**BEWARE:** Online version is more likely a tech preview that will be regularly updated. Using online version as your daily start page may break your configurations with updates. I would suggest you to [fork](#fork) this project and deploy your online version instead. This way, you will have control over updates so nothing will break on a daily usage.
 
 With that in  mind, you can still use the online version and customize it the way you want. All customiztaions will be stored on your browser storage.
 
