@@ -7,7 +7,7 @@ There are multiple ways of using Excalith Start Page. Here is how I use it:
 - **Online Version** for mobile devices (such as iPad) and remote devices (such as remote VMs)
 
 Some side notes
-- If you want to further customize this project, I would suggest you to clone this project and make it your own start page first. The online version is merely a tech preview, so it might break your configurations.
+- If you want to further customize this project, I would suggest you to `fork` this project and make it your own start page first. The online version is merely a tech preview, so it might break your configurations.
 - If you are experiencing some issues regarding configurations, please check [troubleshooting](https://github.com/excalith/excalith-start-page/wiki/Troubleshooting) first before opening an issue.
 
 And, if you are curious, here is the **Start Page** vs **My Terminal** comparison
