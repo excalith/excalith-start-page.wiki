@@ -7,7 +7,7 @@ Here is an example of how I prefer to use it:
 
 After chosing a way to use, you should assign your browsers new tab page with this projects URL (either local or remote). This will override the browsers default new tab page with Excalith Start Page.
 
-## Online Version
+## Online
 **BEWARE:** Online version is more likely a tech preview that will be regularly updated. Using online version as your daily start page may break your configurations with updates. I would suggest you to [fork](#fork) this project and deploy your online version instead. This way, you will have control over updates so nothing will break on a daily usage.
 
 With that in  mind, you can still use the online version and customize it the way you want. All customiztaions will be stored on your browser storage.
@@ -86,7 +86,7 @@ If you want to try out some changes, you can use the built-in editor without has
 2. When you complete editing, hit `SAVE` button located on the bottom right of the window
 3. If you see `Incorrect JSON` error, please check your JSON for errors
 
-## Docker Container
+## Docker
 Docker is another convenient way to host the start page. Using the image, you can choose which version to use and your configuration will not cause any issues with new versions breaking changes. If you want to update to latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
 
 You can either use the image from Docker Hub or Github Registry.
