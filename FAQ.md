@@ -1,3 +1,15 @@
+## How Can I Use This As My Start Page?
+
+There are multiple ways of using Excalith Start Page. You can find more information on [Getting Started](https://github.com/excalith/excalith-start-page/wiki/Getting-Started) page.
+
+Here are current possible options;
+| Option | Description                                                                                                                                                                   |
+| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Online](https://github.com/excalith/excalith-start-page/wiki/Getting-Started#online) | Online version is a tech preview. You can still use this, but not recommended. Any update might break your configuration and you will have to resolve it to continue working. |
+
+| [Fork](https://github.com/excalith/excalith-start-page/wiki/Getting-Started#fork)   | Best way to use. You wil have complete control over the source code.                                                                                                          |
+| [Docker](https://github.com/excalith/excalith-start-page/wiki/Getting-Started#docker) | Another convenient way to use. You will have the control over versions, so it will not break your configuration if you do not update.                                         |
+
 ## Is It Possible To Edit Files In Docker?
 
 If you want to edit only the configuration, you can simply use `config edit` command and change anything provided there. 
