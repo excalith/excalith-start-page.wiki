@@ -1,5 +1,5 @@
 ## How To Use
-There are multiple ways of using Excalith Start Page, allowing you to chose the ones best suit your needs.
+There are multiple ways of using Excalith Start Page, allowing you to chose the ones suit your needs best.
 
 Here is an example of how I prefer to use it:
 - **Docker Version** for computers, which runs in a local container. 
