@@ -1,4 +1,4 @@
-### Troubleshooting Configs
+## Configuration Issues
 
 If the app is not working on your end:
 - You either did something nasty and broke down the app through config file
