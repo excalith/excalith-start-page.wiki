@@ -8,7 +8,7 @@ Before updating, you **really** should check the changes for possible breaking c
 I wouldn't recommend you to use online version as your daily start page since regular updates will probably break your configurations. However, if an error occurs due to next verion not matching your configurations, you can always copy your local configuration. For more information, please refer to [troubleshooting](https://github.com/excalith/excalith-start-page/wiki/Troubleshooting)
 
 
-### Clone
+### Fork
 
 If you have cloned this project and hosting it either on local or remote;
 1. Check the releases for breaking changes
