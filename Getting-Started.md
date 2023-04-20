@@ -8,7 +8,9 @@ Here is how I prefer to use it:
 After chosing a way to use, you should add the URL of this project to your browsers new tab page. This will override the browsers default new tab page with Excalith Start Page.
 
 ## Online Version
-Online version is more likely a tech preview that will be regularly updated. Using online version as your daily start page may break your configurations one day. I suggest you to use other options instead where you have the control of upates.
+**BEWARE:** Online version is more likely a tech preview that will be regularly updated.
+
+Using online version as your daily start page may break your configurations one day. I suggest you to use other options instead where you have the control of upates.
 
 With that in  mind, you can still use the online version and customize it the way you want. All customiztaions will be stored on your browser storage.
 
