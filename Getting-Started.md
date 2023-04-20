@@ -19,7 +19,7 @@ If you want to use online version, I would recommend you to use the remote confi
 #### Editing Local Configuration
 1. Use `config edit` command to launch editor
 2. When you complete editing, hit `SAVE` button located on the bottom right of the window
-3. If you see `Incorrect JSON` error, please check your JSON code for errors
+3. If you see `Incorrect JSON` error, please check your JSON for errors
 
 ## Fork
 A good approach to make your own start page is to make a fork of this project. I suggest you to use this method over others. This way, you will have control over your configurations and versions. Please note that new versions might have breaking changes. If you want to update to the latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
@@ -80,7 +80,7 @@ Just in case you already have a configuration JSON stored somewhere, you can imp
 If you want to try out some changes, you can use the built-in editor without hassling with the default config file of yours.
 1. Use `config edit` command to launch editor
 2. When you complete editing, hit `SAVE` button located on the bottom right of the window
-3. If you see `Incorrect JSON` error, please check your JSON code for errors
+3. If you see `Incorrect JSON` error, please check your JSON for errors
 
 ## Docker Container
 Docker is another convenient way to host the start page. Using the image, you can choose which version to use and your configuration will not cause any issues with new versions breaking changes. If you want to update to latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
@@ -118,4 +118,4 @@ If you want to use online version, I would recommend you to use the remote confi
 #### Editing Local Configuration
 1. Use `config edit` command to launch editor
 2. When you complete editing, hit `SAVE` button located on the bottom right of the window
-3. If you see `Incorrect JSON` error, please check your JSON code for errors
+3. If you see `Incorrect JSON` error, please check your JSON for errors
