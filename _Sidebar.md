@@ -1,12 +1,19 @@
-## Overview
-- [[Home]]
-- [[Getting Started]]
-- [[Updating]]
+## Assets
+- [[Duplicate Assets]]
+- [[Asset Prefixer]]
+- [[Texture Format Fixer]]
+- [[Remove Unused Assets]]
+- [[Batch Rename]]
+- [[Find Unused Assets]]
 
-## Customization
-- [[Configuration]]
-- [[Themes]]
+## Actors
+- [[Select Similar Actors]]
+- [[Batch Duplicate]]
+- [[Randomize Transform]]
 
-## Help
-- [[FAQ]]
-- [[Troubleshooting]]
+## Asset Import Actions
+- [[Auto Fix Texture Properties]]
+- [[Auto Fix Asset Prefix]]
+
+## Custom Windows
+- [[Render Debugger]]
