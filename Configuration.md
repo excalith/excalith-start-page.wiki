@@ -53,7 +53,7 @@ terminal: {
    fixedHeight: true,  // Locks window height to list view (other views such as help won't change the height)
    glowEnabled: true   // Enables or disables the glow
    opacity: 1,         // Changes terminal window opacity (Between 0 and 1)
-   blur: 0             // Changes terminal background blur to given integer in pixels (Overrides opacity and terminal background color)
+   blur: 0             // Sets terminal background blur to given integer in pixels (Works best with wallpaper and overrides both terminal opacity  and terminal background color)
 }
 ```
 
