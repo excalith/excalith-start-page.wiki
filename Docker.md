@@ -2,7 +2,7 @@ Docker is another convenient way to host the start page. Using the image, you ca
 
 You can either build your own Docker Image or use the built image from either [GHCR](https://github.com/excalith/excalith-start-page/pkgs/container/excalith-start-page) or [DockerHub](https://hub.docker.com/r/excalith/start-page).
 
-# Build Docker Image
+## Build Docker Image
 If you have made changes to the source code, you can create a Docker Image to run it.
 
 Create Docker Image
@@ -20,7 +20,7 @@ Launch URL (notice the port 8080)
 http://localhost:8080
 ```
 
-# Pull Docker Image and Run
+## Pull Docker Image and Run
 If you do not want to build from source (ie. no need to change the source code), you can pull the prebuilt images from registries.
 
 ### From Docker Hub
@@ -48,7 +48,7 @@ docker run --name start-page --restart=always -p 8080:3000 -d ghcr.io/excalith/e
 ```
 
 
-# Customization
+## Customization
 If you customized the [startpage.config.js](https://github.com/excalith/excalith-start-page/blob/main/startpage.config.js) source file, it will use those settings. 
 
 However, you can always use `config edit` to change settings, which will save be saved on your browser storage, so it is always good to backup your configuration so you can use it on other devices as well.
