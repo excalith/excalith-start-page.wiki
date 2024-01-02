@@ -9,9 +9,9 @@ Here are major differences between each method
 
 | Online | Fork |  Docker Image |
 |  --- | --- | --- |
-| Always uses latest version, so it can break your local configurations time to time due to new features. | Uses the version you forked until you want to update with upstream. Will not break anything automatically. | Uses the version of the image until you want to update. Will not break anything automatically. |
+| No techie setup needed. However, it always uses latest version, so it can break your local configurations time to time due to new features. | Uses the version you forked until you want to update with upstream. Will not break anything automatically. | Uses the version of the image until you want to update. Will not break anything automatically. |
 | You need to be online to use the page. | This is just the source, you will need to build or deploy in order to use. | Docker will host locally using the optimized build just like you would do with a fork. |
-| Loading resources depends on your connection speed. | You will have total freedom: create docker images, deploy to server or serve locally. | Since it uses the localhost, it will be faster. |
+| Loading resources depends on your connection speed. | You will have total freedom: create docker images, deploy to server or serve locally. | It will use your computer as a server, faster than online method. |
 
 
 After chosing a way to use, you should assign your browsers new tab page with this projects URL (either local or remote). This will override the browsers default new tab page with your new start page!
