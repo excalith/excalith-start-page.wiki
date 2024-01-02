@@ -13,7 +13,8 @@ Here are major differences between each method
 | You need to be online to use the page. | This is just the source, you will need to build or deploy in order to use. | Docker will host locally using the optimized build just like you would do with a fork. |
 | Loading resources depends on your connection speed. | You will have total freedom: create docker images, deploy to server or serve locally. | It will use your computer as a server, faster than online method. |
 
+Please refer to wiki sidebar for detailed instructions on how to use.
 
-After chosing a way to use, you should assign your browsers new tab page with this projects URL (either local or remote). This will override the browsers default new tab page with your new start page!
+# Setting Up As A Start Page
+After chosing a method to start, you should assign your browsers new tab page with this projects URL (either local or remote). This will override the browsers default new tab page with your new start page!
 
-Please refer to wiki sidebar for detailed instructions on how to use
