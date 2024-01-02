@@ -16,5 +16,5 @@ Since you have the source code, you can do anything you want with it! You can ch
 
 From your fork, you can consider to
 - [Serve Locally](https://github.com/excalith/excalith-start-page/wiki/Serve)
-- [Create a Docker Image](https://github.com/excalith/excalith-start-page/wiki/Docker#build-docker-image)
 - [Deploy To Server](https://github.com/excalith/excalith-start-page/wiki/Deploy)
+- [Create a Docker Image](https://github.com/excalith/excalith-start-page/wiki/Docker#build-docker-image)
