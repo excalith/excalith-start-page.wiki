@@ -1,5 +1,6 @@
 ## Overview
 - [[Home]]
+- [[Why]]
 
 ## Getting Started
 - [[Getting Started]]
