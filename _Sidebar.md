@@ -1,6 +1,6 @@
 ## Overview
 - [[Home]]
-- [[Why]]
+- [[Why Another Start Page]]
 
 ## Getting Started
 - [[Getting Started]]
