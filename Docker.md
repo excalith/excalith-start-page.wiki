@@ -25,28 +25,44 @@ If you do not want to build from source (ie. no need to change the source code),
 
 ### From Docker Hub
 
-Pull the latest image
-```bash
+#### Pull the latest image
+This will pull the latest image depending on your platform
+
+```sh
 docker pull excalith/start-page:latest
+
+# Optionally, you can pull a specific platform
+# docker pull --platform linux/amd64 excalith/start-page:latest
+# docker pull --platform linux/arm64 excalith/start-page:latest
 ```
 
-Run the image (change the port mapping of 8080 into something you want)
-```bash
+#### Run the image 
+This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want
+
+```sh
 docker run --name start-page --restart=always -p 8080:3000 -d excalith/start-page
 ```
 
+
 ### From GHCR
 
-Pull the latest image
-```bash
+#### Pull the latest image
+This will pull the latest image depending on your platform
+
+```sh
 docker pull ghcr.io/excalith/excalith-start-page:latest
+
+# You can pull a specific platform as well
+# docker pull --platform linux/amd64 ghcr.io/excalith/excalith-start-page:latest
+# docker pull --platform linux/arm64 ghcr.io/excalith/excalith-start-page:latest
 ```
 
-Run the image (change the port mapping of 8080 into something you want)
-```bash
+#### Run the image 
+This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want
+
+```sh
 docker run --name start-page --restart=always -p 8080:3000 -d ghcr.io/excalith/excalith-start-page
 ```
-
 
 ## Customization
 If you customized the [startpage.config.js](https://github.com/excalith/excalith-start-page/blob/main/startpage.config.js) source file, it will use those settings. 
