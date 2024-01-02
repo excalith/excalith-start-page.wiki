@@ -14,4 +14,6 @@ Here is the major differences between different uses
 | Resources will load slower depending on your connection speed | You will have total freedom: create docker images, deploy to server or serve locally | Since it uses the localhost, it will be faster |
 
 
-After chosing a way to use, you should assign your browsers new tab page with this projects URL (either local or remote). This will override the browsers default new tab page with Excalith Start Page.
+After chosing a way to use, you should assign your browsers new tab page with this projects URL (either local or remote). This will override the browsers default new tab page with your new start page!
+
+Please refer to wiki sidebar for detailed instructions on how to use
