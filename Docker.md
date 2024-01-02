@@ -36,20 +36,17 @@ http://localhost:8080
 ## Pull Docker Image and Run
 If you do not want to build from source (ie. no need to change the source code), you can pull the prebuilt images from registries. Currently supports both **amd64** and **arm64** images.
 
-### From Docker Hub
+### Manually Pulling and Running
+#### From Docker Hub
 
-#### Pull the latest image
+##### Pull the latest image
 This will pull the latest image depending on your platform
 
 ```sh
 docker pull excalith/start-page:latest
-
-# Optionally, you can pull a specific platform
-# docker pull --platform linux/amd64 excalith/start-page:latest
-# docker pull --platform linux/arm64 excalith/start-page:latest
 ```
 
-#### Run the image 
+##### Run the image 
 This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want
 
 ```sh
@@ -57,24 +54,34 @@ docker run --name start-page --restart=always -p 8080:3000 -d excalith/start-pag
 ```
 
 
-### From GHCR
+#### From GHCR
 
-#### Pull the latest image
+##### Pull the latest image
 This will pull the latest image depending on your platform
 
 ```sh
 docker pull ghcr.io/excalith/excalith-start-page:latest
-
-# You can pull a specific platform as well
-# docker pull --platform linux/amd64 ghcr.io/excalith/excalith-start-page:latest
-# docker pull --platform linux/arm64 ghcr.io/excalith/excalith-start-page:latest
 ```
 
-#### Run the image 
+##### Run the image 
 This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want
 
 ```sh
 docker run --name start-page --restart=always -p 8080:3000 -d ghcr.io/excalith/excalith-start-page
+```
+
+### With Docker Compose
+Instead of pulling and running manually, you can also use `docker compose up` command with this `docker-compose.yml` file on your working dir to pull and run.
+
+```yaml
+name: start-page
+services:
+    start-page:
+        container_name: start-page
+        restart: always
+        ports:
+            - 8080:3000
+        image: excalith/start-page
 ```
 
 ## Customization
