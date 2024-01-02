@@ -17,11 +17,3 @@ There are multiple ways of using Excalith Start Page. Here is how I use it:
 ### Got Wiki Feedbacks?
 
 If you think the Wiki Pages need improvements, please suggest an idea [Wiki Page Improvement Ideas](https://github.com/excalith/excalith-start-page/discussions/32) discussion.
-
-### Curious?
-
-This project started by my OCD's triggered due to none of the start pages felt cozy enough on my environments. So, I decided to create my own start page, inspired from my own terminal setup.
-
-If you are curious, here is the **Start Page** vs **My Terminal** comparison. If even more curious, you can check my [.dotfiles repository](https://github.com/excalith/.dotfiles) for my configurations.
-
-![Comparison of Start Page with my terminal](https://raw.githubusercontent.com/excalith/excalith-start-page/main/.github/comparison.png)
