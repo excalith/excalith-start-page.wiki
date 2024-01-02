@@ -1,3 +1,5 @@
+If you can't find what you are looking for here, please refer to [Q&A Discussions](https://github.com/excalith/excalith-start-page/discussions/categories/q-a) and feel free to create a new discussion!
+
 ## How Can I Use This?
 
 There are multiple ways of using Excalith Start Page, allowing you to chose the ones suit your needs best. You can find more information on [Getting Started](https://github.com/excalith/excalith-start-page/wiki/Getting-Started) page.
