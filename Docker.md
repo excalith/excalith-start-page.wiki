@@ -1,12 +1,12 @@
 Docker is another convenient way to host the start page. Using the image, you can choose which version to use and your configuration will not cause any issues with new versions breaking changes. If you want to update to latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
 
-You can either use the image from Docker Hub or Github Registry or build your own Docker Image.
+You can either build your own Docker Image or use the built image from either [GHCR](https://github.com/excalith/excalith-start-page/pkgs/container/excalith-start-page) or [DockerHub](https://hub.docker.com/r/excalith/start-page).
 
 # Build Docker Image
 Will be updated
 
 # Pull Docker Image and Run
-You can pull the docker image either from [GHCR](https://github.com/excalith/excalith-start-page/pkgs/container/excalith-start-page) or [DockerHub](https://hub.docker.com/r/excalith/start-page)
+If you do not want to build from source (ie. no need to change the source code), you can pull the prebuilt images from registries.
 
 ### From Docker Hub
 
