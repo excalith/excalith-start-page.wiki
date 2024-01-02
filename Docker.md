@@ -26,13 +26,6 @@ This will create a container named `start-page` that runs on 8080 port. Also whe
 yarn docker:run
 ```
 
-#### Launch App
-Launch the URL on your browser. Please notice the port 8080.
-
-```sh
-http://localhost:8080
-```
-
 ## Pull Docker Image and Run
 If you do not want to build from source (ie. no need to change the source code), you can pull the prebuilt images from registries. Currently supports both **amd64** and **arm64** images.
 
@@ -82,6 +75,13 @@ services:
         ports:
             - 8080:3000
         image: excalith/start-page
+```
+
+## Launch App
+Launch the URL on your browser. Please notice the port 8080.
+
+```sh
+http://localhost:8080
 ```
 
 ## Customization
