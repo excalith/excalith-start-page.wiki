@@ -30,41 +30,37 @@ yarn docker:run
 If you do not want to build from source (ie. no need to change the source code), you can pull the prebuilt images from registries. Currently supports both **amd64** and **arm64** images.
 
 ### Manually Pulling and Running
-#### From Docker Hub
+#### From Docker Hub Registry
 
-##### Pull the latest image
-This will pull the latest image depending on your platform
+1. **Pull the latest image:** This will pull the latest image depending on your platform
 
 ```sh
 docker pull excalith/start-page:latest
 ```
 
-##### Run the image 
-This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want
+2. **Run the image:** This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want
 
 ```sh
 docker run --name start-page --restart=always -p 8080:3000 -d excalith/start-page
 ```
 
 
-#### From GHCR
+#### From GHCR Registry
 
-##### Pull the latest image
-This will pull the latest image depending on your platform
+1. **Pull the latest image:** This will pull the latest image depending on your platform
 
 ```sh
 docker pull ghcr.io/excalith/excalith-start-page:latest
 ```
 
-##### Run the image 
-This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want
+2. **Run the image:** This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want
 
 ```sh
 docker run --name start-page --restart=always -p 8080:3000 -d ghcr.io/excalith/excalith-start-page
 ```
 
 ### With Docker Compose
-Instead of pulling and running manually, you can also use `docker compose up` command with this `docker-compose.yml` file on your working dir to pull and run.
+Instead of pulling and running manually, you can also use `docker compose up` command with this `docker-compose.yml` file on your working dir to pull and run. You can modify the snippet below to your own liking.
 
 ```yaml
 name: start-page
@@ -78,7 +74,7 @@ services:
 ```
 
 ## Launch App
-Launch the URL on your browser. Please notice the port 8080.
+Launch the URL on your browser. Please notice the port 8080 and update the localhost with an IP address if necessary.
 
 ```sh
 http://localhost:8080
