@@ -1,0 +1,1 @@
+Documentations are regularly updated with each release. Please compare your version with latest release [![Latest Release](https://img.shields.io/github/v/release/excalith/excalith-start-page)](https://github.com/excalith/excalith-start-page/releases/latest)
