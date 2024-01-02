@@ -1,4 +1,4 @@
-If you can't find what you are looking for here, please refer to [Q&A Discussions](https://github.com/excalith/excalith-start-page/discussions/categories/q-a) and feel free to create a new discussion!
+If you can't find what you are looking for here, please check the [Q&A Discussions](https://github.com/excalith/excalith-start-page/discussions/categories/q-a) and feel free to create a new discussion!
 
 ## How Can I Use This?
 
