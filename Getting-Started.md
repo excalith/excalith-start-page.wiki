@@ -1,11 +1,11 @@
 ## How To Use
 There are multiple ways of using Excalith Start Page, allowing you to chose the ones suit your needs best.
 
-Here is an example of how I prefer to use it:
+This is an example of how I prefer to use it:
 - **Docker Version** for computers, which runs in a local container. 
 - **Online Version** for mobile devices (such as iPad) and remote devices (such as remote VMs). Please refer to [Online Version](https://github.com/excalith/excalith-start-page/wiki/Online) for some warnings.
 
-Here is the major differences between each method
+Here are major differences between each method
 
 | Online | Fork |  Docker Image |
 |  --- | --- | --- |
