@@ -1,12 +1,12 @@
 Thanks for checking out this wiki!
 
-You can find some tips on [configuration](https://github.com/excalith/excalith-start-page/wiki/Configuration) for the configuration file and [getting started](https://github.com/excalith/excalith-start-page/wiki/Getting-Started) for ideas on using and making this project your own!
+You can find customization instructions on [how to customize](https://github.com/excalith/excalith-start-page/wiki/How-To-Customize) and [getting started](https://github.com/excalith/excalith-start-page/wiki/Getting-Started) for making this project your own!
 
 ### Example Usage
 
 There are multiple ways of using Excalith Start Page. Here is how I use it:
 - **Docker Version** for computers, which runs in a local container
-- **Online Version** for mobile devices (such as iPad) and remote devices (such as remote VMs)
+- **Online Version** for mobile devices (such as tablets) and remote devices (such as remote VMs)
 
 ### Side Notes
 
