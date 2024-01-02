@@ -9,6 +9,7 @@
   - [[Docker]]
   - [[Deploy]]
   - [[Serve]]
+- [[How To Use]]
 
 ## Updating
 - [[Updating]]
