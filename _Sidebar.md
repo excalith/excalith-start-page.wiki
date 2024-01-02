@@ -9,6 +9,7 @@
 - [[Updating]]
 
 ## Customization
+- [[How To Customize]]
 - [[Configuration]]
 - [[Themes]]
 
