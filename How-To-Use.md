@@ -4,6 +4,7 @@ Before diving deep into customizations, it is better to know what this start pag
 - Filter links by typing in the prompt
   - Quickly filter links by typing in the prompt. Hitting <kbd>Enter</kbd> will open all filtered links at once
   - If nothing filtered, the text in prompt will use the default search engine for searching your input
+  - Force search using <kbd>CTRL</kbd> + <kbd>ENTER</kbd> without launching filtered links
 - Launch websites directly from the prompt. Just type the URL (ie. `github.com`)
 - Search websites with custom commands. For example, type `s some weird bug` to search StackOverflow for `some weird bug`
 - Wallpaper support through URL with blur and fade effects
