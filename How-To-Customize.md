@@ -17,6 +17,7 @@ You can use the built-in editor for customizing on the fly. If you are using mul
 
 ### Import Remote Config
 If you already have stored your configuration on a remote, you can import your remote configuration by using `config import <url>`.
+
 **Example:**
 ```sh
 config import https://raw.githubusercontent.com/excalith/.dotfiles/main/config/startpage/excalith-start-page.json
