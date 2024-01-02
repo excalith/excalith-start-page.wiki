@@ -5,18 +5,31 @@ You can either build your own Docker Image or use the built image from either [G
 ## Build Docker Image
 If you have made changes to the source code, you can create a Docker Image to run it.
 
-Create Docker Image
-```bash
-docker build -t start-page .
+### Create Docker Image and Run
+You can use Docker commands yourself to build and run, but for convinience I also added those commands to simplify the process.
+
+#### Create Image
+This command will build Docker Image for AMD64 devices
+```sh
+yarn docker:build:amd64
 ```
 
-Run Docker Image (change the port mapping of 8080 into something you want)
-```bash
-docker run --name start-page --restart=always -p 8080:3000 start-page
+This command will build Docker Image for ARM64 devices
+```sh
+yarn docker:build:arm64
 ```
 
-Launch URL (notice the port 8080)
-```bash
+
+#### Run Image
+This will create a container named `start-page` that runs on 8080 port. Also whenever you restart your computer, it will always restart if your Docker app runs on the background.
+```sh
+yarn docker:run
+```
+
+#### Launch App
+Launch the URL on your browser. Please notice the port 8080.
+
+```sh
 http://localhost:8080
 ```
 
