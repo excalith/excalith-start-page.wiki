@@ -1,6 +1,6 @@
 Thanks for checking out this wiki!
 
-You can find customization instructions on [how to customize](https://github.com/excalith/excalith-start-page/wiki/How-To-Customize) and [getting started](https://github.com/excalith/excalith-start-page/wiki/Getting-Started) for making this project your own!
+You can find instructions on [getting started](https://github.com/excalith/excalith-start-page/wiki/Getting-Started) and tips on [how to customize](https://github.com/excalith/excalith-start-page/wiki/How-To-Customize) within this wiki to make your own start page!
 
 ### Example Usage
 
