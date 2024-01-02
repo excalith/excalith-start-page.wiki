@@ -16,4 +16,4 @@ If you already have stored your configuration on a remote, you can import your r
 config import https://raw.githubusercontent.com/excalith/.dotfiles/main/config/startpage/excalith-start-page.json
 ```
 
-For more information about customizing, please refer to the [configuration wiki](https://github.com/excalith/excalith-start-page/wiki/Configuration) page.
+For more information, please refer to [How To Customize](https://github.com/excalith/excalith-start-page/wiki/How-To-Customize) wiki page.
