@@ -5,6 +5,15 @@ Here is an example of how I prefer to use it:
 - **Docker Version** for computers, which runs in a local container. 
 - **Online Version** for mobile devices (such as iPad) and remote devices (such as remote VMs). Please refer to [Online Version](#online-version) below for some warnings.
 
+Here is the major differences between different uses
+
+| Online | Fork |  Docker |
+|  --- | --- | --- |
+| Always uses latest version, so it can break your local configurations time to time due to new features. | Uses the version you forked until you want to update with upstream. Will not break anything automatically. | Uses the version of the image until you want to update. Will not break anything automatically. |
+| You need to be online to use the page. | This is just the source, you will need to build or deploy in order to use | Docker will host locally using the optimized build just like you would do with a fork |
+| Resources will load slower depending on your connection speed | You will have the freedom how and where to serve | Since it uses the localhost, it will be faster |
+
+
 After chosing a way to use, you should assign your browsers new tab page with this projects URL (either local or remote). This will override the browsers default new tab page with Excalith Start Page.
 
 ## Online
