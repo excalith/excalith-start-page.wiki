@@ -23,6 +23,4 @@ However, if you want to change the source code (aka. the files), you cannot do t
 - Host it locally
 - Pretty much do anything you desire
 
-with your changes on top of my source.
-
-Have a look at [Getting Started / Fork](https://github.com/excalith/excalith-start-page/wiki/Getting-Started#fork) section of the wiki for more information.
+with your changes on top of my source. Have a look at [Fork](https://github.com/excalith/excalith-start-page/wiki/Fork) wiki page for more information.
