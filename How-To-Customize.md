@@ -1,3 +1,8 @@
+# Customization
+There are basically 2 ways of customizing this project
+- From your source code (fork)
+- From built-in config tool (on-the-fly)
+
 ## Changing The Source
 If you already forked the project, you can change the [startpage.config.js](https://github.com/excalith/excalith-start-page/blob/main/startpage.config.js) file located in the project root. 
 
@@ -23,6 +28,5 @@ If you already have stored your configuration on a remote, you can import your r
 config import https://raw.githubusercontent.com/excalith/.dotfiles/main/config/startpage/excalith-start-page.json
 ```
 
----
-
-For more information about customizing, please refer to the [configuration wiki](https://github.com/excalith/excalith-start-page/wiki/Configuration) page.
+# The Configuration Data
+The configuration data can be overwhelming at first look. But we have a nice and clean [configuration](https://github.com/excalith/excalith-start-page/wiki/Configuration) wiki page explains each item individually, so you do not need to guess what is what.
