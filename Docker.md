@@ -3,7 +3,22 @@ Docker is another convenient way to host the start page. Using the image, you ca
 You can either build your own Docker Image or use the built image from either [GHCR](https://github.com/excalith/excalith-start-page/pkgs/container/excalith-start-page) or [DockerHub](https://hub.docker.com/r/excalith/start-page).
 
 # Build Docker Image
-Will be updated.
+If you have made changes to the source code, you can create a Docker Image to run it.
+
+Create Docker Image
+```bash
+docker build -t start-page .
+```
+
+Run Docker Image (change the port mapping of 8080 into something you want)
+```bash
+docker run --name start-page --restart=always -p 8080:3000 start-page
+```
+
+Launch URL (notice the port 8080)
+```bash
+http://localhost:8080
+```
 
 # Pull Docker Image and Run
 If you do not want to build from source (ie. no need to change the source code), you can pull the prebuilt images from registries.
