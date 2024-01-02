@@ -7,7 +7,7 @@ A good approach to make your own start page is to make a fork of this project. I
    - Fire up your beloved terminal
    - Locate to the project directory
    - Use `yarn` command within project directory to install all dependencies
-4. Update the `startpage.config.js` file and any other files you want to customize. For more information, please refer to [customization wiki page](https://github.com/excalith/excalith-start-page/wiki/Configuration)
+4. Update the `startpage.config.js` file and any other files you want to customize. For more information, please refer to [How To Customize](https://github.com/excalith/excalith-start-page/wiki/How-To-Customize) wiki page.
 5. Use `yarn dev` command to start local server for preview of your changes
 6. Commit and push your changes to your remote repository
 
