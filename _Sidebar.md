@@ -4,8 +4,8 @@
   - [[Online]]
   - [[Fork]]
   - [[Docker]]
-  - [[Serve]]
   - [[Deploy]]
+  - [[Serve]]
 - [[Updating]]
 
 ## Customization
