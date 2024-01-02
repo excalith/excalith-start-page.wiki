@@ -7,7 +7,7 @@ Here is an example of how I prefer to use it:
 
 Here is the major differences between different uses
 
-| Online | Fork |  Docker |
+| Online | Fork |  Docker Image |
 |  --- | --- | --- |
 | Always uses latest version, so it can break your local configurations time to time due to new features. | Uses the version you forked until you want to update with upstream. Will not break anything automatically. | Uses the version of the image until you want to update. Will not break anything automatically. |
 | You need to be online to use the page. | This is just the source, you will need to build or deploy in order to use. | Docker will host locally using the optimized build just like you would do with a fork. |
