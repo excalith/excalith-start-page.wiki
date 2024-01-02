@@ -14,7 +14,7 @@ Before diving deep into customizations, it is better to know what this start pag
 - Built-in configuration editor to easily edit and save your configuration
 
 
-### Key Bindings
+## Key Bindings
 Those key bindings should help you use start page like your own terminal
 
 - Use <kbd>→</kbd> to auto-complete the suggestion
@@ -24,7 +24,7 @@ Those key bindings should help you use start page like your own terminal
 - Close windows with <kbd>ESC</kbd>
   
 
-### Built-In Commands
+## Built-In Commands
 There are several commands to help you configure and make it suit your desktop environment.
 
 - Show usage with `help` command (shows basic usage and your configured search shortcuts)
