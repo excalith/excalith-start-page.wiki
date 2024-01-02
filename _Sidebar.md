@@ -1,11 +1,15 @@
 ## Overview
 - [[Home]]
+
+## Getting Started
 - [[Getting Started]]
   - [[Online]]
   - [[Fork]]
   - [[Docker]]
   - [[Deploy]]
   - [[Serve]]
+
+## Updating
 - [[Updating]]
 
 ## Customization
