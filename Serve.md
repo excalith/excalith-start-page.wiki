@@ -4,4 +4,4 @@ You can build the project locally and run it on your device. In order to do that
 - Then you can use [PM2](https://pm2.keymetrics.io/) or any equivalent service to host the project locally, even auto-start after reboots/restarts.
 
 ## Customization
-All customizations you made will be stored on your browser storage, so it is always good to backup your configuration so you can use it on other devices as well. For more information about customizing, please refer to the [configuration wiki](https://github.com/excalith/excalith-start-page/wiki/Configuration) page.
+For more information, please refer to [How To Customize](https://github.com/excalith/excalith-start-page/wiki/How-To-Customize) wiki page.
