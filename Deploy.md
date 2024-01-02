@@ -8,4 +8,6 @@ If you prefer this way, please refer to [Vercel Documentation](https://vercel.co
 - Whenever you push your changes on a branch other than `main`, vercel will provide you a link for preview to test it out. If everything is in order, you can merge it into `main` to use it as production-ready.
 
 ## Customization
-If you customized the [startpage.config.js](https://github.com/excalith/excalith-start-page/blob/main/startpage.config.js) source file, it will use those settings. However, you can always use `config edit` to change settings. All customizations you made will be stored on your browser storage, so it is always good to backup your configuration so you can use it on other devices as well. For more information about customizing, please refer to the [configuration wiki](https://github.com/excalith/excalith-start-page/wiki/Configuration) page.
+If you customized the [startpage.config.js](https://github.com/excalith/excalith-start-page/blob/main/startpage.config.js) source file, it will use those settings. 
+
+However, you can always use `config edit` to change settings, which will save be saved on your browser storage, so it is always good to backup your configuration so you can use it on other devices as well. For more information about customizing, please refer to the [configuration wiki](https://github.com/excalith/excalith-start-page/wiki/Configuration) page.
