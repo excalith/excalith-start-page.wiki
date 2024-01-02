@@ -21,7 +21,7 @@ http://localhost:8080
 ```
 
 ## Pull Docker Image and Run
-If you do not want to build from source (ie. no need to change the source code), you can pull the prebuilt images from registries.
+If you do not want to build from source (ie. no need to change the source code), you can pull the prebuilt images from registries. Currently supports both **amd64** and **arm64** images.
 
 ### From Docker Hub
 
