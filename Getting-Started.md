@@ -15,6 +15,6 @@ Here are major differences between each method
 
 Please refer to wiki sidebar for detailed instructions on how to use.
 
-# Setting Up As A Start Page
+## Setting Up As A Start Page
 After chosing a method to start, you should assign your browsers new tab page with this projects URL (either local or remote). This will override the browsers default new tab page with your new start page!
 
