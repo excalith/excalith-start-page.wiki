@@ -118,10 +118,15 @@ docker run --name start-page --restart=always -p 8080:3000 -d ghcr.io/excalith/e
 
 ### Customizing
 #### Importing Remote Configuration
-If you want to use online version, I would recommend you to use the remote configuration import feature. This feature allows you to import your json configuration from an URL using `config import <url>`. This way, you will always have a backup file of your configuration. 
+You can import your remote configuration easily by using `config import <url>`. This way, you will always have a backup file of your configuration. 
+
+**Example:**
+```sh
+config import https://raw.githubusercontent.com/excalith/.dotfiles/main/config/startpage/excalith-start-page.json
+```
 
 #### Editing Local Configuration
-You can always use the built-in editor for customizing on the fly. This will store your configuration on your browsers local storage. If you are using multiple browsers, you can copy-paste the configuration from the editor into your other browsers.
+You can always use the built-in editor for customizing on the fly. This will store your configuration on your browsers local storage. If you are using multiple browsers, you can copy-paste the configuration from the editor into your other browsers. Even better, you can create a public repository for this config file so you can import it anytime.
 
 1. Use `config edit` command to launch editor
 2. When you complete editing, hit `SAVE` button located on the bottom right of the window
