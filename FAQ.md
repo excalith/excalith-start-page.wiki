@@ -13,7 +13,7 @@ Here are current possible options;
 
 ## Is It Possible To Edit Files In Docker?
 
-If you want to edit only the configuration, you can simply use `config edit` command and change anything provided there.
+If you want to edit only the configuration, you can simply use `config edit` command and change anything provided there. You can find instructions on customizing [here](https://github.com/excalith/excalith-start-page/wiki/How-To-Customize).
 
 However, if you want to change the source code (aka. the files), you cannot do that in your Docker container since it serves an optimized build. Instead, you should `fork` this **git repository** (not the docker image from registry) and make your changes within the source code. With this way, you will be cloning the source code of this project and
 
