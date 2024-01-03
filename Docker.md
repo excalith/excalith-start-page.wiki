@@ -38,7 +38,7 @@ If you do not want to build from source (ie. no need to change the source code),
 docker pull excalith/start-page:latest
 ```
 
-2. **Run the image:** This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want
+2. **Run the image:** This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want.
 
 ```sh
 docker run --name start-page --restart=always -p 8080:3000 -d excalith/start-page
@@ -53,7 +53,7 @@ docker run --name start-page --restart=always -p 8080:3000 -d excalith/start-pag
 docker pull ghcr.io/excalith/excalith-start-page:latest
 ```
 
-2. **Run the image:** This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want
+2. **Run the image:** This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want.
 
 ```sh
 docker run --name start-page --restart=always -p 8080:3000 -d ghcr.io/excalith/excalith-start-page
