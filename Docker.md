@@ -67,7 +67,7 @@ name: start-page
 services:
     start-page:
         container_name: start-page
-        restart: always
+        restart: unless-stopped
         ports:
             - 8080:3000
         image: excalith/start-page
