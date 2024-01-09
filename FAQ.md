@@ -13,7 +13,7 @@ Here are some comparisons
 
 ## Is It Possible To Edit Files In Docker?
 
-If you want to edit only the configuration, you can simply use `config edit` command and change anything provided there. You can find instructions on customizing [here](https://github.com/excalith/excalith-start-page/wiki/How-To-Customize).
+If you want to edit only the configuration, you can simply use `config edit` command and change anything provided there. You can find instructions about customizing on [How To Customize](https://github.com/excalith/excalith-start-page/wiki/How-To-Customize) wiki page.
 
 If you used Docker bind volumes while composing, you can change the configurations from your file system directly. However, this won't apply for the default volumes where they persist within Docker.
 
