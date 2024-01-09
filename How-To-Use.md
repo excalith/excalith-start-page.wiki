@@ -11,7 +11,7 @@ Before diving deep into customizations, it is better to know what this start pag
 - Customizable Fetch UI for fetching browser and system data, including custom image support
 - Autosuggest and Autocomplete support just like `zsh` and `fish`
 - Cycle through filtered links back and forth
-- Multiple theme support (check all [available themes](./public/themes/))
+- Multiple theme support (check all [available themes](https://github.com/excalith/excalith-start-page/wiki/Themes))
 - Built-in configuration editor to easily edit and save your configuration
 
 
@@ -33,7 +33,7 @@ There are several commands to help you configure and make it suit your desktop e
 - Update your configuration with `config` command
   - `config help` - Displays config command usage
   - `config import <url>` - Import configuration from a URL to your local storage
-  - `config theme` - Lists all [available themes](./public/themes/)
+  - `config theme` - Lists all [available themes](https://github.com/excalith/excalith-start-page/wiki/Themes)
   - `config theme <theme-name>` - Switches between themes and sets your local configuration
   - `config edit` - Edit local configuration within editor
   - `config reset` - Reset your configuration to default
