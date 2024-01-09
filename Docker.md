@@ -1,94 +1,150 @@
-Docker is another convenient way to host the start page. Using the image, you can choose which version to use and your configuration will not cause any issues with new versions breaking changes. If you want to update to latest version, please refer to the [updating](https://github.com/excalith/excalith-start-page/wiki/Updating) page for more information.
+# Docker
+You can use prebuilt images using [Docker Compose](https://docs.docker.com/compose/)
 
-You can either build your own Docker Image or use the built image from either [GHCR](https://github.com/excalith/excalith-start-page/pkgs/container/excalith-start-page) or [DockerHub](https://hub.docker.com/r/excalith/start-page).
-
-## Build Docker Image
-If you have made changes to the source code, you can create a Docker Image to run it.
-
-### Create Docker Image and Run
-You can use Docker commands yourself to build and run, but for convinience I also added those commands to simplify the process.
-
-#### Create Image
-This command will build Docker Image for AMD64 devices
-```sh
-yarn docker:build:amd64
-```
-
-This command will build Docker Image for ARM64 devices
-```sh
-yarn docker:build:arm64
-```
+## Prerequisites
+- [Docker](https://docs.docker.com/get-docker/)
+- A device with `amd64` or `arm64` based architecture
 
 
-#### Run Image
-This will create a container named `start-page` that runs on 8080 port. Also whenever you restart your computer, it will always restart if your Docker app runs on the background.
-```sh
-yarn docker:run
-```
+# Installation
 
-## Pull Docker Image and Run
-If you do not want to build from source (ie. no need to change the source code), you can pull the prebuilt images from registries. Currently supports both **amd64** and **arm64** images.
+### Preperation
+To install, create a file called `docker-compose.yml` and paste the code below into it. 
 
-### Manually Pulling and Running
-#### From Docker Hub Registry
+<details open>
+<summary>Compose (Basic)</summary>
+<br>
 
-1. **Pull the latest image:** This will pull the latest image depending on your platform
-
-```sh
-docker pull excalith/start-page:latest
-```
-
-2. **Run the image:** This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want.
-
-```sh
-docker run --name start-page --restart=always -p 8080:3000 -d excalith/start-page
-```
-
-
-#### From GHCR Registry
-
-1. **Pull the latest image:** This will pull the latest image depending on your platform
-
-```sh
-docker pull ghcr.io/excalith/excalith-start-page:latest
-```
-
-2. **Run the image:** This will run the image on 8080 port and will always start on reboot. You can change the port mapping of 8080 into something you want.
-
-```sh
-docker run --name start-page --restart=always -p 8080:3000 -d ghcr.io/excalith/excalith-start-page
-```
-
-### With Docker Compose
-Instead of pulling and running manually, you can also use `docker compose up` command with this `docker-compose.yml` file on your working dir to pull and run. You can modify the snippet below to your own liking.
+This compose file will be used to
+1. Pull the image from Docker registry
+2. Run the image as a container on port `8080` (You can change the port as you wish.)
+3. Create a volume called `excalith-start-page` where your configurations will persist
 
 ```yaml
-name: start-page
+version: '3.8'
+
 services:
-    start-page:
-        container_name: start-page
-        restart: unless-stopped
-        ports:
-            - 8080:3000
-        image: excalith/start-page
+  start-page:
+    container_name: start-page
+    image: excalith/start-page
+    restart: unless-stopped
+    ports:
+      - 8080:3000
+    volumes:
+      - data:/app/public/data
+
+volumes:
+  data:
+    name: excalith-start-page
+```
+</details>
+
+<details>
+<summary>Compose (Advanced)</summary>
+<br>
+
+This compose file will mount *your* directory as the data folder for Excalith Start Page. In order for you and Docker to have permissions to read and right, you need to give them. Please keep in mind that giving permissions should be carefully done.
+
+Here is the warning from [Docker Documentation](https://docs.docker.com/storage/#bind-mounts) regarding bind volumes:
+
+> **Warning:**
+> 
+> Bind mounts allow write access to files on the host by default.
+> 
+> One side effect of using bind mounts is that you can change the host
+> filesystem via processes running in a container, including creating,
+> modifying, or deleting important system files or directories. This is a
+> powerful ability which can have security implications, including impacting
+> non-Docker processes on the host system.
+
+With this in mind;
+- Update `user`
+  - Either use `0:0` to give root permissions
+  - Use your own `UID:GID` respectively
+- Update your directory by replacing `username` with your own username and a custom folder for your data to persist.
+- Optionally, update your port from `8080` into one you wish
+
+```yaml
+version: '3.8'
+
+services:
+  start-page:
+    container_name: excalith-start-page
+    image: excalith/start-page
+    restart: unless-stopped
+    user: 0:0
+    ports:
+      - 8080:3000
+    volumes:
+      - home/username/excalith-start-page/:/app/data"
+
+volumes:
+  data:
+    name: excalith-start-page
+```
+</details>
+
+### Running Compose
+You should be in the same directory where you created the `docker-compose.yml` file. From there, you should run the following command on your terminal:
+
+```sh
+docker-compose up -d # Detached mode starts in background
 ```
 
-## Launch App
-Launch the URL on your browser. Please notice the port 8080 and update the localhost with an IP address if necessary.
+This will
+
+- Pull the latest image from Docker Hub depending on your hardware
+- Create a container called `excalith-start-page`
+- Provide you an access using the port on compose file (default `8080`)
+- Create a volume for your configuration to persist
+
+
+### Launching
+Launch the URL on your browser. Please notice the port `8080` and update it if necessary.
 
 ```sh
 http://localhost:8080
 ```
 
-## Customization
-If you customized the [startpage.config.js](https://github.com/excalith/excalith-start-page/blob/main/startpage.config.js) source file, it will use those settings. 
+# Updating
+Navigate to the directory where your `docker-compose.yml` located.
 
-However, you can always use `config edit` to change settings, which will save be saved on your browser storage, so it is always good to backup your configuration so you can use it on other devices as well.
-
-If you already have stored your configuration on a remote, you can import your remote configuration by using `config import <url>`.
-**Example:**
 ```sh
-config import https://raw.githubusercontent.com/excalith/.dotfiles/main/config/startpage/excalith-start-page.json
+# Stop start page container
+docker compose down
+
+# Pull latest image of start page
+docker compose pull
+
+# Start container with the latest image
+docker compose up -d
 ```
 
-For more information, please refer to [How To Customize](https://github.com/excalith/excalith-start-page/wiki/How-To-Customize) wiki page.
+Optionally, you can remove unused images
+> [!CAUTION] 
+> This will remove all unused images that are currently not running
+
+```sh
+docker image prune
+```
+
+# Uninstalling
+Navigate to the directory where your `docker-compose.yml` located.
+
+```sh
+# Stop the service
+docker compose down
+
+# Remove compose file
+rm docker-compose.yml
+```
+
+Optionally, you can remove unused images
+> [!CAUTION] 
+This will remove all unused images that are currently not running
+
+```sh
+docker image prune
+```
+
+
