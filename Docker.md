@@ -12,7 +12,7 @@ You can use prebuilt images using [Docker Compose](https://docs.docker.com/compo
 To install, create a file called `docker-compose.yml` and paste the code below into it. 
 
 <details open>
-<summary>Compose (Basic)</summary>
+<summary><b>Compose - Volume (Basic)</b></summary>
 <br>
 
 This compose file will be used to
@@ -40,7 +40,7 @@ volumes:
 </details>
 
 <details>
-<summary>Compose (Advanced)</summary>
+<summary><b>Compose - Bind Mount (Advanced)</b></summary>
 <br>
 
 This compose file will mount *your* directory as the data folder for Excalith Start Page. In order for you and Docker to have permissions to read and right, you need to give them. Please keep in mind that giving permissions should be carefully done.
@@ -64,6 +64,8 @@ With this in mind;
 - Update your directory by replacing `username` with your own username and a custom folder for your data to persist.
 - Optionally, update your port from `8080` into one you wish
 
+> **Note:** While using bind mounts, you will only have the **required** `settings.json` file within your directory. However, you can populate your data mount with your custom assets and themes yourself. Please check [How To Customize](https://github.com/excalith/excalith-start-page/wiki/How-To-Customize#from-docker-mount) wiki page for more information.
+
 ```yaml
 version: '3.8'
 
@@ -82,6 +84,9 @@ volumes:
   data:
     name: excalith-start-page
 ```
+
+If you are having troubles with this option (ie. no `settings.json` were created), you should check your RWX permissions for that folder, and update them if necessary at your own risk.
+
 </details>
 
 ### Running Compose
@@ -97,7 +102,6 @@ This will
 - Create a container called `excalith-start-page`
 - Provide you an access using the port on compose file (default `8080`)
 - Create a volume for your configuration to persist
-
 
 ### Launching
 Launch the URL on your browser. Please notice the port `8080` and update it if necessary.

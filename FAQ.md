@@ -4,14 +4,12 @@ If you can't find what you are looking for here, please check the [Q&A Discussio
 
 There are multiple ways of using Excalith Start Page, allowing you to chose the ones suit your needs best. You can find more information on [Getting Started](https://github.com/excalith/excalith-start-page/wiki/Getting-Started) page.
 
-Here are current possible options;
-| Option | Description |
-| ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Online](https://github.com/excalith/excalith-start-page/wiki/Online) | Online version is a tech preview. You can still use this, but **not recommended**. Please follow read the instructions for more information. |
-| [Fork](https://github.com/excalith/excalith-start-page/wiki/Fork) | Best way to use. You will have complete control over the source code. |
-| [Docker](https://github.com/excalith/excalith-start-page/wiki/Docker) | Another convenient way to use. You will have the control over versions, so it will not break your configuration if you do not update. |
-| [Deploy](https://github.com/excalith/excalith-start-page/wiki/Deploy) | You can deploy from your fork to your server. |
-| [Serve](https://github.com/excalith/excalith-start-page/wiki/Serve) | You can build your fork and serve locally. |
+Here are some comparisons
+| Preview Version | Fork |  Docker |
+|  --- | --- | --- |
+| No techie setup needed. However, it always uses latest version, so it can break your local configurations time to time due to new features. | Uses the version you forked until you want to update with upstream. Will not break anything automatically. | Uses the version of the image until you want to update. Will not break anything automatically. |
+| You need to be online to use the page. | This is just the source, you will need to build or deploy in order to use. | Docker will host locally using the optimized build just like you would do with a fork. |
+| Loading resources depends on your connection speed. | You will have total freedom: create docker images, deploy to server or serve locally. | It will use your computer as a server, faster than online method. |
 
 ## Is It Possible To Edit Files In Docker?
 
