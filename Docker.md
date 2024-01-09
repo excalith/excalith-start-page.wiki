@@ -12,10 +12,10 @@ You can use prebuilt images using [Docker Compose](https://docs.docker.com/compo
 To install, create a file called `docker-compose.yml` and paste the code below into it. 
 
 <details open>
-<summary><b>Compose - Volume (Basic)</b></summary>
+<summary><b>Compose - Volume (Recommended)</b></summary>
 <br>
 
-This compose file will be used to
+This option is simple to use and the recommended way. This compose file will be used to
 1. Pull the image from Docker registry
 2. Run the image as a container on port `8080` (You can change the port as you wish.)
 3. Create a volume called `excalith-start-page` where your configurations will persist
