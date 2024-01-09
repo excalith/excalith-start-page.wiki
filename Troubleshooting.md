@@ -20,7 +20,7 @@ Otherwise, please follow these steps before opening an issue
 5. Check if the value of settings is set
    - Check if settings key is present in the list
    - Check if it is a valid JSON file
-   - Open [default configuration file](https://github.com/excalith/excalith-start-page/wiki/Configuration) in new tab
+   - Open [default settings file](https://github.com/excalith/excalith-start-page/blob/main/data/settings.json) in new tab
      - You can copy your own config file and paste it into your code editor. From there, you can compare it with the latest default configuration. Your file is most probably has obsolete structure.
      - You can delete `settings` to reset back to default configuration. Beware, it will remove all your configurations if you haven't backed it up yet.
 6. After fixing your data, paste settings data back.
