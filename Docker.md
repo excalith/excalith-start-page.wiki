@@ -43,7 +43,7 @@ volumes:
 <summary><b>Compose - Bind Mount (Advanced)</b></summary>
 <br>
 
-This compose file will mount *your* directory as the data folder for Excalith Start Page. In order for you and Docker to have permissions to read and right, you need to give them. Please keep in mind that giving permissions should be carefully done.
+This option is more advanced than the previous one, which will mount *your* directory as the data folder for Excalith Start Page. In order for you and Docker to have permissions to read and write, you should adjust those permissions yourself, depending on your OS and settings.
 
 Here is the warning from [Docker Documentation](https://docs.docker.com/storage/#bind-mounts) regarding bind volumes:
 
@@ -57,6 +57,11 @@ Here is the warning from [Docker Documentation](https://docs.docker.com/storage/
 > powerful ability which can have security implications, including impacting
 > non-Docker processes on the host system.
 
+And documentations regarding file sharing
+- [Linux](https://docs.docker.com/desktop/settings/linux/#file-sharing)
+- [Mac](https://docs.docker.com/desktop/settings/mac/#file-sharing)
+- [Windows](https://docs.docker.com/desktop/settings/windows/#file-sharing)
+  
 With this in mind;
 - Update `user`
   - Either use `0:0` to give root permissions
@@ -78,14 +83,14 @@ services:
     ports:
       - 8080:3000
     volumes:
-      - home/username/excalith-start-page/:/app/data"
+      - /home/username/excalith-start-page/:/app/data"
 
 volumes:
   data:
     name: excalith-start-page
 ```
 
-If you are having troubles with this option (ie. no `settings.json` were created), you should check your RWX permissions for that folder, and update them if necessary at your own risk.
+If you are still having troubles with this option (ie. no `settings.json` were created or log errors from Docker), you may need to change RWX permissions at your own risk.
 
 </details>
 
