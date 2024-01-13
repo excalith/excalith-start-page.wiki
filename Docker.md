@@ -69,6 +69,8 @@ With this in mind;
 - Update your directory by replacing `username` with your own username and a custom folder for your data to persist.
 - Optionally, update your port from `8080` into one you wish
 
+When you launch the app for the first time, it will either read the existing `settings.json` file or create a new file for it.
+
 > **Note:** While using bind mounts, you will only have the **required** `settings.json` file within your directory. This is intended by following best practices to keep things tidy and respect your space. For more information regarding this, and some utility scripts to download your select assets and themes from your terminal [check this discussion thread](https://github.com/excalith/excalith-start-page/discussions/61).
 
 
