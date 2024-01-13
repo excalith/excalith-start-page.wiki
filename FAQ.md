@@ -19,7 +19,7 @@ If you used Docker bind volumes while composing, you can change the configuratio
 
 However, if you want to change the source code (aka. the files), you cannot do that in your Docker container since it serves an optimized build. Instead, you should `fork` this **git repository** (not the docker image from registry) and make your changes within the source code. 
 
-## Docker Bind Mounts Does Not Have Assets And Files
+## Docker Bind Mounts Does Not Have Assets And Themes
 
 While using bind mounts, you will only have the **required** `settings.json` file within your directory. This is intended by following best practices to keep things tidy and respect your space.
 
