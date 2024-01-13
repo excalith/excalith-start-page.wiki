@@ -21,6 +21,6 @@ However, if you want to change the source code (aka. the files), you cannot do t
 
 ## Docker Bind Mounts Does Not Have Assets And Themes
 
-While using bind mounts, you will only have the **required** `settings.json` file within your directory. This is intended by following best practices to keep things tidy and respect your space.
+It is intended this way, following best practices to keep things tidy and respect your space. The goal is to minimize any interference with your own mounted directory, putting only place the essential configuration file needed for the app to run.
 
 If you want to download assets and / or themes from the original repository, please check out [this Q&A discussion](https://github.com/excalith/excalith-start-page/discussions/61) for some scripts to do this automatically.
