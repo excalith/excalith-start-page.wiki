@@ -18,3 +18,9 @@ If you want to edit only the configuration, you can simply use `config edit` com
 If you used Docker bind volumes while composing, you can change the configurations from your file system directly. However, this won't apply for the default volumes where they persist within Docker.
 
 However, if you want to change the source code (aka. the files), you cannot do that in your Docker container since it serves an optimized build. Instead, you should `fork` this **git repository** (not the docker image from registry) and make your changes within the source code. 
+
+## Docker Bind Mounts Does Not Have Assets And Files
+
+While using bind mounts, you will only have the **required** `settings.json` file within your directory. This is intended by following best practices to keep things tidy and respect your space.
+
+If you want to download assets and / or themes from the original repository, please check out [this Q&A discussion](https://github.com/excalith/excalith-start-page/discussions/61) for some scripts to do this automatically.
