@@ -35,7 +35,7 @@ Theme colors throughout the app
 ### Wallpaper
 You can add wallpapers to your start page, fade in using fancy easings and blur the image.
 
-> [!INFO]
+> [!TIP]
 > For the wallpaper, you can use `svg`, `png`, `jpg`, `webp` or `gif`.
 
 ```json
@@ -82,7 +82,7 @@ The mighty prompt line for your input
 ### Fetch
 Displays time, date, system and browser information. Trying to mimic [neofetch](https://github.com/dylanaraps/neofetch) command.
 
-> [!INFO]
+> [!TIP]
 > If the fetch image is `svg`, `png` or `gif`, it should also apply as a favicon. 
 
 For `fetch.data`;
