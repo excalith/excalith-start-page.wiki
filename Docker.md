@@ -69,7 +69,8 @@ With this in mind;
 - Update your directory by replacing `username` with your own username and a custom folder for your data to persist.
 - Optionally, update your port from `8080` into one you wish
 
-> **Note:** While using bind mounts, you will only have the **required** `settings.json` file within your directory. However, you can populate your data mount with your custom assets and themes yourself. Please check [How To Customize](https://github.com/excalith/excalith-start-page/wiki/How-To-Customize#from-docker-mount) wiki page for more information.
+> **Note:** While using bind mounts, you will only have the **required** `settings.json` file within your directory. This is intended by following best practices to keep things tidy and respect your space. The goal is to minimize any interference with your own mounted directory, putting only place the essential configuration file needed for the app to run.
+
 
 ```yaml
 version: '3.8'
