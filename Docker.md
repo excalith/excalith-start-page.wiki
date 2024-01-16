@@ -31,7 +31,7 @@ services:
     ports:
       - 8080:3000
     volumes:
-      - data:/app/public/data
+      - data:/app/data
 
 volumes:
   data:
