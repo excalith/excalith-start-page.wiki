@@ -39,10 +39,10 @@ If you prefer this way, please refer to [Vercel Documentation](https://vercel.co
 - Do not push your small changes directly into `main` branch. I suggest you to use different branches for this.
 - Whenever you push your changes on a branch other than `main`, vercel will provide you a link for preview to test it out. If everything is in order, you can merge it into `main` to use it as production-ready.
 
-### Serve
+### Self Host On Local Machine
 
 You can build the project locally and run it on your device. In order to do that, 
-- Use `yarn export` command to export the project into `out` folder. 
+- Use `yarn build` command to build the app. 
 - Then you can use [PM2](https://pm2.keymetrics.io/) or any equivalent service to host the project locally, even auto-start after reboots/restarts.
 
 
