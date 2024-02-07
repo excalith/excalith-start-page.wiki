@@ -27,7 +27,7 @@ Since a fork is a copy of the repository, you can always check the latest change
 
 Since you have the source code, you can do anything you want with it! You can change the logic, add more cool stuff which are not present in the current project. You can create your own docker images, serve it either locally or online.
 
-### Deploy
+### Deploy To A Server
 
 You can deploy your fork to a server easily. I prefer [Vercel](https://vercel.com/) for such purposes. 
 You can create a Vercel account, and link your own repository there. Whenever you push your changes into `main` branch, it will automatically deploy your version into Vercel servers, with a human-readable link.
