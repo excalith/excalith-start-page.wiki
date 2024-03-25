@@ -47,6 +47,9 @@ You can add wallpapers to your start page, fade in using fancy easings and blur 
 }
 ```
 
+> [!WARNING]
+> Safari handles SVG's in a different way. If you encounter issues with wallpapers on Safari, you might need to fix the SVG file or change the wallpaper with an image format such as PNG and JPG.
+
 ### Terminal
 The window and background related settings
 
