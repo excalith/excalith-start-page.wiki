@@ -7,8 +7,9 @@ This guide shows you the configuration file for latest release and provides all 
 ### Username
 Changes user name of prompt and page title
 
-```js
-"username": "Your Name"
+```json
+"username": "Your Name",
+"title": "Browser Tab Title"
 ```
 
 ### Theme
